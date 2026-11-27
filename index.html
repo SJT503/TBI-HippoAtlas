@@ -13,7 +13,7 @@
       <div>
         <div class="brand-title">
           TBI-HippoAtlas
-          <span class="brand-badge">v2.0 · GSE333879</span>
+          <span class="brand-badge">v2.1 · GSE333879</span>
         </div>
         <div class="brand-subtitle">
           Single-Nucleus &amp; Human-Translational Reference Atlas of the Chronic (30-Day) Post-Traumatic Mouse Hippocampus
@@ -22,8 +22,9 @@
       <div class="ext-links">
         <a class="ext-pill" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333879" target="_blank" rel="noopener">NCBI GEO: GSE333879</a>
         <a class="ext-pill" href="https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1473151" target="_blank" rel="noopener">BioProject: PRJNA1473151</a>
-        <a class="ext-pill" href="https://doi.org/10.5281/zenodo.20508985" target="_blank" rel="noopener">Zenodo: 10.5281/zenodo.20508985</a>
+        <a class="ext-pill" href="https://doi.org/10.5281/zenodo.24588468" target="_blank" rel="noopener">Zenodo: v2.0.0</a>
         <a class="ext-pill" href="https://github.com/SJT503/TBI_hippocampus_snRNAseq_descriptor" target="_blank" rel="noopener">GitHub Pipeline</a>
+        <button id="btn-share-url" class="ext-pill btn-pill" type="button">Copy Share Link</button>
       </div>
     </div>
   </header>
@@ -74,15 +75,73 @@
             </select>
           </div>
           <div class="control-group">
-            <label for="sel-color">Annotation / Technical Overlay</label>
+            <label for="sel-color">Annotation / Single-Nucleus Overlay</label>
             <select id="sel-color">
               <option value="ct">7 Curated Major Cell Classes (Okabe-Ito)</option>
               <option value="sub">Excitatory Subfields (DG / CA3 / CA2 / CA1)</option>
+              <option value="fp">Single-Nucleus Gene Expression (FeaturePlot)</option>
               <option value="sr">Independent SingleR Reference Labels</option>
               <option value="lib">Library (Sham / CCI_Scr / CCI_TGFbetaR1_KO)</option>
               <option value="dbl">Residual Multiplet Flag (scDblFinder)</option>
               <option value="dec">Ambient RNA Contamination % (decontX)</option>
               <option value="umi">Sequencing Depth: log10(UMIs)</option>
+            </select>
+          </div>
+          <div id="fp-gene-wrap" class="control-group" style="display:none;">
+            <label for="sel-fp-gene">Single-Nucleus FeaturePlot Gene (44 Exact Sparse Genes, log1p CP10K)</label>
+            <select id="sel-fp-gene">
+              <optgroup label="Canonical Lineage &amp; Mural Markers">
+                <option value="Slc17a7">Slc17a7 (Excitatory)</option>
+                <option value="Satb2">Satb2 (Excitatory)</option>
+                <option value="Gad1">Gad1 (Inhibitory)</option>
+                <option value="Gad2">Gad2 (Inhibitory)</option>
+                <option value="Aqp4">Aqp4 (Astrocytes)</option>
+                <option value="Slc1a3">Slc1a3 (Astrocytes)</option>
+                <option value="Plp1">Plp1 (Oligodendrocytes)</option>
+                <option value="Mbp">Mbp (Oligodendrocytes)</option>
+                <option value="Pdgfra">Pdgfra (OPCs)</option>
+                <option value="Cspg4">Cspg4 (OPCs)</option>
+                <option value="Csf1r">Csf1r (Microglia)</option>
+                <option value="Hexb">Hexb (Microglia)</option>
+                <option value="Rgs5">Rgs5 (Pericytes)</option>
+                <option value="Col1a1">Col1a1 (VLMC / Fibroblasts)</option>
+                <option value="Flt1">Flt1 (Endothelial)</option>
+              </optgroup>
+              <optgroup label="Trisynaptic Hippocampal Subfields">
+                <option value="Prox1">Prox1 (DG)</option>
+                <option value="C1ql2">C1ql2 (DG)</option>
+                <option value="Grik4">Grik4 (CA3)</option>
+                <option value="Car12">Car12 (CA3)</option>
+                <option value="Amigo2">Amigo2 (CA2)</option>
+                <option value="Rgs14">Rgs14 (CA2)</option>
+                <option value="Wfs1">Wfs1 (CA1)</option>
+                <option value="Fibcd1">Fibcd1 (CA1)</option>
+              </optgroup>
+              <optgroup label="Clinical &amp; Exploratory TBI Biomarkers">
+                <option value="Gfap">Gfap / GFAP (Tier A)</option>
+                <option value="Uchl1">Uchl1 / UCHL1 (Tier A)</option>
+                <option value="Nefl">Nefl / NEFL (Tier A)</option>
+                <option value="Mapt" selected>Mapt / MAPT (Tier A)</option>
+                <option value="S100b">S100b / S100B (Tier A)</option>
+                <option value="Eno2">Eno2 / ENO2 (Tier A)</option>
+                <option value="Aldoc">Aldoc / ALDOC (Tier B)</option>
+                <option value="Fabp7">Fabp7 / FABP7 (Tier B)</option>
+                <option value="Chil1">Chil1 / CHI3L1 (Tier B)</option>
+                <option value="Trem2">Trem2 / TREM2 (Tier B)</option>
+                <option value="Pdgfrb">Pdgfrb / PDGFRB (Tier B)</option>
+                <option value="Nefh">Nefh / NEFH (Tier B)</option>
+              </optgroup>
+              <optgroup label="CNS Clinical Drug Targets (Open Targets)">
+                <option value="Grin2a">Grin2a / GRIN2A (CNS Ph4)</option>
+                <option value="Grin2b">Grin2b / GRIN2B (CNS Ph4)</option>
+                <option value="Gabrb3">Gabrb3 / GABRB3 (CNS Ph4)</option>
+                <option value="Cacna2d1">Cacna2d1 / CACNA2D1 (CNS Ph4)</option>
+                <option value="S1pr1">S1pr1 / S1PR1 (CNS Ph4)</option>
+                <option value="Fgfr3">Fgfr3 / FGFR3 (CNS Ph4)</option>
+                <option value="Erbb4">Erbb4 / ERBB4 (CNS Ph4)</option>
+                <option value="Pde4b">Pde4b / PDE4B (CNS Ph4)</option>
+                <option value="Pla2g7">Pla2g7 / PLA2G7 (CNS Ph3)</option>
+              </optgroup>
             </select>
           </div>
           <div class="control-group">
@@ -103,14 +162,14 @@
       </div>
     </section>
 
-    <!-- MODULE 2: GENE & SUBFIELD QUERY -->
+    <!-- MODULE 2: GENE, CROSS-SPECIES & ENRICHMENT QUERY -->
     <section id="tab-gene" class="tab-panel">
       <div class="grid-2col">
         <div class="card">
-          <div class="card-title">Multi-Gene &amp; Ortholog Search</div>
-          <div class="card-desc">Query any of the 32,285 mouse features (27,371 detected with pct_detected &gt; 0) by mouse or human HGNC symbol.</div>
+          <div class="card-title">Multi-Gene, Ortholog &amp; Signature Enrichment</div>
+          <div class="card-desc">Query any of 32,285 mouse features (27,371 detected) by mouse or human HGNC symbol for dot plots, human brain comparison, and hypergeometric signature enrichment.</div>
           <div class="control-group">
-            <label for="inp-genes">Mouse or Human Gene Symbols (comma or space separated, up to 16)</label>
+            <label for="inp-genes">Mouse or Human Gene List (comma or space separated; up to 50 for enrichment, first 14 plotted)</label>
             <textarea id="inp-genes" rows="3">Slc17a7, Gad1, Aqp4, Gfap, Plp1, Pdgfra, Csf1r, Pdgfrb, Rgs5, Prox1, Grik4, Amigo2, Wfs1</textarea>
             <div class="preset-row">
               <button class="chip-btn primary" data-preset="Slc17a7, Satb2, Gad1, Gad2, Aqp4, Slc1a3, Plp1, Mbp, Pdgfra, Csf1r, Hexb, Pdgfrb, Rgs5">7-Class Markers</button>
@@ -119,26 +178,45 @@
               <button class="chip-btn" data-preset="Grm5, Grin2a, Gabra5, Adora1, Slc1a2, Kcnj10, P2ry12, Csf1r, Pdgfrb, Ednrb">Druggable Targets</button>
             </div>
           </div>
-          <button id="btn-run-gene" class="btn-action">Update Expression &amp; Subfield Plots</button>
-          <button id="btn-dl-gene" class="chip-btn" style="margin-left:8px;">Export CSV</button>
-          <div id="gene-match-status" class="notice-box notice-teal" style="margin-top:12px;">Ready.</div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;">
+            <button id="btn-run-gene" class="btn-action">Run Query &amp; Enrichment</button>
+            <button id="btn-dl-gene" class="chip-btn">CSV (Genes)</button>
+            <button id="btn-dl-enrich" class="chip-btn">CSV (FDR)</button>
+          </div>
+          <div id="gene-match-status" class="notice-box notice-teal" style="margin-top:10px;">Ready.</div>
           <div class="notice-box notice-amber">
-            <strong>Gene Universe Definition:</strong> Detection is defined strictly on <code>any(pct_detected &gt; 0)</code> across all 35,047 post-QC nuclei (27,371 / 32,285 mm10-2020-A features; 24,514 retained in Seurat under per-library <code>min.cells = 3</code>).
+            <strong>Gene Universe &amp; Cross-Species Scope:</strong> Detection uses <code>any(pct_detected &gt; 0)</code> across 35,047 nuclei (27,371 / 32,285 features; 24,514 under <code>min.cells = 3</code>), paired with HPA v24 adult human brain single-cell profiles (13,415 1:1 orthologs) and BH-FDR signature deconvolution.
           </div>
         </div>
         <div>
           <div class="card">
-            <div class="card-title">Cell-Class Expression Dot Plot (Pooled 35,047 Nuclei)</div>
-            <div id="plot-dotplot" style="width:100%;height:360px;"></div>
-          </div>
-          <div class="grid-equal">
-            <div class="card">
-              <div class="card-title">Excitatory Hippocampal Subfield Profile (DG / CA3 / CA2 / CA1)</div>
-              <div id="plot-subfield" style="width:100%;height:300px;"></div>
+            <div class="card-title">
+              <span>Cell-Class Expression Dot Plot (Pooled 35,047 Nuclei · SVG Export Ready)</span>
             </div>
-            <div class="card">
-              <div class="card-title">External Validation vs. Hipposeq (GSE74985, n = 1,148 Genes)</div>
-              <div id="plot-hipposeq" style="width:100%;height:300px;"></div>
+            <div id="plot-dotplot" style="width:100%;height:315px;"></div>
+          </div>
+          <div class="grid-3equal">
+            <div class="card" style="margin-bottom:0;">
+              <div class="card-title" style="font-size:13.5px;">Excitatory Subfields (DG–CA1)</div>
+              <div id="plot-subfield" style="width:100%;height:285px;"></div>
+            </div>
+            <div class="card" style="margin-bottom:0;">
+              <div class="card-title" style="font-size:13.5px;">
+                <span>Mouse vs. Human Brain</span>
+                <select id="sel-cs-gene" class="mini-select" aria-label="Cross-species gene"></select>
+              </div>
+              <div id="plot-cross-species" style="width:100%;height:285px;"></div>
+            </div>
+            <div class="card" style="margin-bottom:0;">
+              <div class="card-title" style="font-size:13px;">
+                <span id="lbl-third-card">Hipposeq (n = 1,148)</span>
+                <span class="subview-pills">
+                  <button type="button" id="btn-subview-hippo" class="mini-pill active">Hipposeq</button>
+                  <button type="button" id="btn-subview-enrich" class="mini-pill">Set FDR</button>
+                </span>
+              </div>
+              <div id="plot-hipposeq" style="width:100%;height:285px;"></div>
+              <div id="plot-enrich" style="width:100%;height:285px;display:none;"></div>
             </div>
           </div>
         </div>
@@ -284,36 +362,43 @@
           <div class="card-desc">All raw FASTQs (~216 GB), count matrices, Seurat reference objects, and tabular lookup suites are openly archived under CC0 / MIT terms.</div>
           <ul style="padding-left:18px;line-height:1.9;margin-bottom:14px;">
             <li><strong>Raw FASTQs &amp; 10x MEX/HDF5 Matrices:</strong> <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333879" target="_blank">NCBI GEO GSE333879</a> (SRA <code>SRX33691010–SRX33691012</code>)</li>
-            <li><strong>Reproducible Pipeline &amp; Offline Web Snapshot:</strong> <a href="https://doi.org/10.5281/zenodo.20508985" target="_blank">Zenodo Concept DOI 10.5281/zenodo.20508985</a></li>
-            <li><strong>Interactive JSON Bundles (Direct Download):</strong>
+            <li><strong>Reproducible Pipeline &amp; Offline Web Snapshot:</strong> <a href="https://doi.org/10.5281/zenodo.20508985" target="_blank">Zenodo Concept DOI 10.5281/zenodo.20508985</a> (v2.0.0: <a href="https://doi.org/10.5281/zenodo.24588468" target="_blank">10.5281/zenodo.24588468</a>)</li>
+            <li><strong>Interactive RFC-8259 JSON Bundles (Direct Download):</strong>
               <a href="data/cells_35047.json" download>cells_35047.json</a> ·
+              <a href="data/featureplot_44genes.json" download>featureplot_44genes.json</a> ·
               <a href="data/genes_32285.json" download>genes_32285.json</a> ·
               <a href="data/translational_bundle.json" download>translational_bundle.json</a> ·
               <a href="data/qc_bundle.json" download>qc_bundle.json</a>
             </li>
           </ul>
+          <div style="margin-bottom:12px;">
+            <button id="btn-copy-bibtex" class="chip-btn primary" type="button">Copy BibTeX Citation</button>
+            <span id="bibtex-toast" style="font-size:12px;color:#0f766e;margin-left:8px;"></span>
+          </div>
           <div class="notice-box notice-info">
             <strong>Long-Term Archival &amp; Maintenance Pledge:</strong> The web interface is hosted as a zero-backend static application on GitHub Pages with a complete offline-executable mirror archived on Zenodo, backed by a minimum 5-year active maintenance commitment (2026–2031) by the authors at Shantou University Medical College.
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">Reference Label-Transfer &amp; Spatial Deconvolution Starter Code</div>
-          <div class="card-desc">Build the Seurat v5 reference directly from public GEO GSE333879 matrices + metadata (with optional singlet and unperturbed reference filtering):</div>
-          <pre class="code-block"># R (Seurat v5): Construct reference from GEO GSE333879 &amp; transfer labels
+          <div class="card-title">Reference Label-Transfer &amp; Interoperability Starter Code (R Seurat v5 &amp; Python Scanpy)</div>
+          <div class="card-desc">Construct the reference directly from public GEO GSE333879 matrices + metadata (with optional singlet and unperturbed Sham + CCI_Scr filtering):</div>
+          <pre class="code-block"># R (Seurat v5): Construct reference &amp; transfer labels to query dataset
 library(Seurat)
 meta &lt;- read.csv("per_nucleus_metadata.csv", row.names = "barcode")
-# Combine the three 10x HDF5/MEX matrices from GSE333879_RAW.tar
 cts  &lt;- Read10X_h5("GSM9776429_Sham_filtered_feature_bc_matrix.h5") # + GSM9776430/31
 ref  &lt;- CreateSeuratObject(counts = cts[, rownames(meta)], meta.data = meta)
-# Retain scDblFinder singlets (and optionally unperturbed Sham + CCI_Scr)
-ref_clean &lt;- subset(ref, subset = scDblFinder_class == "singlet" &amp;
-                    library %in% c("Sham", "CCI_Scr"))
+ref_clean &lt;- subset(ref, subset = scDblFinder_class == "singlet" &amp; library %in% c("Sham", "CCI_Scr"))
 ref_clean &lt;- NormalizeData(ref_clean) |&gt; FindVariableFeatures() |&gt; ScaleData() |&gt; RunPCA()
-
 anchors &lt;- FindTransferAnchors(reference = ref_clean, query = query_obj, dims = 1:30)
-pred &lt;- TransferData(anchorset = anchors, refdata = ref_clean$novogene_celltype, dims = 1:30)
-query_obj &lt;- AddMetaData(query_obj, metadata = pred)</pre>
+query_obj &lt;- AddMetaData(query_obj, TransferData(anchorset = anchors, refdata = ref_clean$novogene_celltype))
+
+# Python (Scanpy / AnnData): Load 10x matrices + curated metadata
+import scanpy as sc, pandas as pd
+meta = pd.read_csv("per_nucleus_metadata.csv", index_col="barcode")
+ad = sc.read_10x_h5("GSM9776429_Sham_filtered_feature_bc_matrix.h5") # concat 3 libraries
+ad.obs = meta.loc[ad.obs_names]
+ad_ref = ad[(ad.obs["scDblFinder_class"] == "singlet") &amp; (ad.obs["library"].isin(["Sham", "CCI_Scr"]))].copy()</pre>
         </div>
       </div>
     </section>

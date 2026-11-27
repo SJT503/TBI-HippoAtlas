@@ -2986,5 +2986,72 @@
       "Empirical_Recall_Pct": 100.0,
       "False_Positive_Hits": 0
     }
+  ],
+  "singlet_library_robustness": [
+    {
+      "Subset_ID": "All_PostQC_35047",
+      "Total_Nuclei": 35047,
+      "220_Marker_Tau_Median": 0.9328,
+      "220_Marker_Tau_Spearman_vs_FullAtlas": 1.0,
+      "S100b_OPCs_Pct": 18.52,
+      "S100b_Astrocytes_Pct": 11.37,
+      "S100b_OPC_gt_Astrocyte_Confirmed": true,
+      "Mapt_Oligodendrocytes_Pct": 82.16,
+      "Mapt_Excitatory_Pct": 73.57,
+      "Gfap_Astrocytes_Pct": 16.09,
+      "Trem2_Microglia_Pct": 48.54
+    },
+    {
+      "Subset_ID": "Singlets_scDblFinder_32238",
+      "Total_Nuclei": 32241,
+      "220_Marker_Tau_Median": 0.9433,
+      "220_Marker_Tau_Spearman_vs_FullAtlas": 0.9733,
+      "S100b_OPCs_Pct": 17.52,
+      "S100b_Astrocytes_Pct": 11.42,
+      "S100b_OPC_gt_Astrocyte_Confirmed": true,
+      "Mapt_Oligodendrocytes_Pct": 81.67,
+      "Mapt_Excitatory_Pct": 72.0,
+      "Gfap_Astrocytes_Pct": 16.05,
+      "Trem2_Microglia_Pct": 48.26
+    },
+    {
+      "Subset_ID": "Unperturbed_Sham_plus_CCIScr_18223",
+      "Total_Nuclei": 18223,
+      "220_Marker_Tau_Median": 0.9342,
+      "220_Marker_Tau_Spearman_vs_FullAtlas": 0.9852,
+      "S100b_OPCs_Pct": 22.42,
+      "S100b_Astrocytes_Pct": 13.17,
+      "S100b_OPC_gt_Astrocyte_Confirmed": true,
+      "Mapt_Oligodendrocytes_Pct": 88.27,
+      "Mapt_Excitatory_Pct": 79.36,
+      "Gfap_Astrocytes_Pct": 21.29,
+      "Trem2_Microglia_Pct": 50.3
+    },
+    {
+      "Subset_ID": "Sham_Only_11378",
+      "Total_Nuclei": 11378,
+      "220_Marker_Tau_Median": 0.9421,
+      "220_Marker_Tau_Spearman_vs_FullAtlas": 0.9613,
+      "S100b_OPCs_Pct": 16.72,
+      "S100b_Astrocytes_Pct": 10.0,
+      "S100b_OPC_gt_Astrocyte_Confirmed": true,
+      "Mapt_Oligodendrocytes_Pct": 84.41,
+      "Mapt_Excitatory_Pct": 73.97,
+      "Gfap_Astrocytes_Pct": 19.52,
+      "Trem2_Microglia_Pct": 43.37
+    },
+    {
+      "Subset_ID": "CCI_Scr_Only_6845",
+      "Total_Nuclei": 6845,
+      "220_Marker_Tau_Median": 0.9286,
+      "220_Marker_Tau_Spearman_vs_FullAtlas": 0.9674,
+      "S100b_OPCs_Pct": 32.07,
+      "S100b_Astrocytes_Pct": 17.69,
+      "S100b_OPC_gt_Astrocyte_Confirmed": true,
+      "Mapt_Oligodendrocytes_Pct": 92.89,
+      "Mapt_Excitatory_Pct": 91.0,
+      "Gfap_Astrocytes_Pct": 23.81,
+      "Trem2_Microglia_Pct": 59.72
+    }
   ]
 }
