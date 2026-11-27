@@ -10,7 +10,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 100.0,
       "Median_decontX_Retained_Pct": 5.59,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "Sham",
@@ -22,7 +22,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 61.49,
       "Median_decontX_Retained_Pct": 7.45,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "Sham",
@@ -34,7 +34,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 17.2,
       "Median_decontX_Retained_Pct": 4.01,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "Sham",
@@ -46,7 +46,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 9.91,
       "Median_decontX_Retained_Pct": 11.52,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "Sham",
@@ -58,7 +58,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 5.9,
       "Median_decontX_Retained_Pct": 3.72,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "Sham",
@@ -70,7 +70,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 1.85,
       "Median_decontX_Retained_Pct": 2.77,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "Sham",
@@ -82,7 +82,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 2.73,
       "Median_decontX_Retained_Pct": 4.48,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "Sham",
@@ -94,7 +94,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 0.92,
       "Median_decontX_Retained_Pct": 2.79,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "Sham",
@@ -682,7 +682,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 100.0,
       "Median_decontX_Retained_Pct": 4.97,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_Scr",
@@ -694,7 +694,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 47.26,
       "Median_decontX_Retained_Pct": 8.39,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_Scr",
@@ -706,7 +706,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 23.83,
       "Median_decontX_Retained_Pct": 3.32,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_Scr",
@@ -718,7 +718,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 15.69,
       "Median_decontX_Retained_Pct": 12.68,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_Scr",
@@ -730,7 +730,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 7.22,
       "Median_decontX_Retained_Pct": 3.36,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_Scr",
@@ -742,7 +742,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 2.15,
       "Median_decontX_Retained_Pct": 2.42,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_Scr",
@@ -754,7 +754,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 2.69,
       "Median_decontX_Retained_Pct": 4.76,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_Scr",
@@ -766,7 +766,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 1.17,
       "Median_decontX_Retained_Pct": 3.01,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_Scr",
@@ -838,7 +838,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 2.17,
       "Median_decontX_Retained_Pct": 2.42,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_Scr",
@@ -934,7 +934,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 2.2,
       "Median_decontX_Retained_Pct": 2.42,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_Scr",
@@ -1354,7 +1354,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 100.0,
       "Median_decontX_Retained_Pct": 5.81,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_TGFbetaR1_KO",
@@ -1366,7 +1366,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 46.96,
       "Median_decontX_Retained_Pct": 6.81,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_TGFbetaR1_KO",
@@ -1378,7 +1378,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 24.13,
       "Median_decontX_Retained_Pct": 4.71,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_TGFbetaR1_KO",
@@ -1390,7 +1390,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 15.08,
       "Median_decontX_Retained_Pct": 13.81,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_TGFbetaR1_KO",
@@ -1402,7 +1402,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 5.88,
       "Median_decontX_Retained_Pct": 4.92,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_TGFbetaR1_KO",
@@ -1414,7 +1414,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 4.05,
       "Median_decontX_Retained_Pct": 4.04,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_TGFbetaR1_KO",
@@ -1426,7 +1426,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 2.93,
       "Median_decontX_Retained_Pct": 5.3,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_TGFbetaR1_KO",
@@ -1438,7 +1438,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 0.97,
       "Median_decontX_Retained_Pct": 5.47,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "CCI_TGFbetaR1_KO",
@@ -2026,7 +2026,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 100.0,
       "Median_decontX_Retained_Pct": 5.62,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "All",
@@ -2038,7 +2038,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 51.73,
       "Median_decontX_Retained_Pct": 7.24,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "All",
@@ -2050,7 +2050,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 21.82,
       "Median_decontX_Retained_Pct": 4.21,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "All",
@@ -2062,7 +2062,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 13.52,
       "Median_decontX_Retained_Pct": 12.8,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "All",
@@ -2074,7 +2074,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 6.15,
       "Median_decontX_Retained_Pct": 4.12,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "All",
@@ -2086,7 +2086,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 2.96,
       "Median_decontX_Retained_Pct": 3.6,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "All",
@@ -2098,7 +2098,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 2.82,
       "Median_decontX_Retained_Pct": 4.87,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "All",
@@ -2110,7 +2110,7 @@
       "Retained_Pct_of_Class": 100.0,
       "Share_of_Retained_Library_Pct": 1.0,
       "Median_decontX_Retained_Pct": 4.09,
-      "Median_decontX_Excluded_Pct": NaN
+      "Median_decontX_Excluded_Pct": null
     },
     {
       "Library": "All",
@@ -2875,7 +2875,7 @@
     {
       "Probe_ID": "MT_CTRL0_F",
       "Cassette_or_ChrM_Pos_nt": 2000,
-      "Dist_Upstream_of_AATAAA_nt": "",
+      "Dist_Upstream_of_AATAAA_nt": null,
       "Probe_23mer_Sequence": "AACGGCCGCGGTATCCTGACCGT",
       "Region_Description": "chrM mt-Rnr2 positive control [Forward]",
       "Hits_L007": 4967,
@@ -2885,7 +2885,7 @@
     {
       "Probe_ID": "MT_CTRL0_RC",
       "Cassette_or_ChrM_Pos_nt": 2000,
-      "Dist_Upstream_of_AATAAA_nt": "",
+      "Dist_Upstream_of_AATAAA_nt": null,
       "Probe_23mer_Sequence": "ACGGTCAGGATACCGCGGCCGTT",
       "Region_Description": "chrM mt-Rnr2 positive control [RevComp]",
       "Hits_L007": 380,
@@ -2895,7 +2895,7 @@
     {
       "Probe_ID": "MT_CTRL1_F",
       "Cassette_or_ChrM_Pos_nt": 4000,
-      "Dist_Upstream_of_AATAAA_nt": "",
+      "Dist_Upstream_of_AATAAA_nt": null,
       "Probe_23mer_Sequence": "TGAGTAGGCCTGGAATTCAGCCT",
       "Region_Description": "chrM mt-Nd1 positive control [Forward]",
       "Hits_L007": 97,
@@ -2905,7 +2905,7 @@
     {
       "Probe_ID": "MT_CTRL1_RC",
       "Cassette_or_ChrM_Pos_nt": 4000,
-      "Dist_Upstream_of_AATAAA_nt": "",
+      "Dist_Upstream_of_AATAAA_nt": null,
       "Probe_23mer_Sequence": "AGGCTGAATTCCAGGCCTACTCA",
       "Region_Description": "chrM mt-Nd1 positive control [RevComp]",
       "Hits_L007": 29,
@@ -2920,7 +2920,7 @@
       "Equivalent_Fraction_ppm": 0.0,
       "Detected_SACAS9_3P_3336_F": 0,
       "Detected_SACAS9_3P_3430_F": 0,
-      "Empirical_Recall_Pct": "",
+      "Empirical_Recall_Pct": null,
       "False_Positive_Hits": 0
     },
     {
