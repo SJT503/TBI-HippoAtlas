@@ -13,7 +13,7 @@
       <div>
         <div class="brand-title">
           TBI-HippoAtlas
-          <span class="brand-badge">v1.0 · GSE333879</span>
+          <span class="brand-badge">v2.0 · GSE333879</span>
         </div>
         <div class="brand-subtitle">
           Single-Nucleus &amp; Human-Translational Reference Atlas of the Chronic (30-Day) Post-Traumatic Mouse Hippocampus
@@ -76,16 +76,18 @@
           <div class="control-group">
             <label for="sel-color">Annotation / Technical Overlay</label>
             <select id="sel-color">
-              <option value="ct">7 Curated Major Cell Classes (incl. Vascular/Mural)</option>
-              <option value="sub">Excitatory Hippocampal Subfields (CA3 / DG / CA1 / CA2)</option>
-              <option value="sr">Independent SingleR Reference Categories</option>
-              <option value="dbl">Residual Multiplet Flag (scDblFinder xgboost)</option>
+              <option value="ct">7 Curated Major Cell Classes (Okabe-Ito)</option>
+              <option value="sub">Excitatory Subfields (DG / CA3 / CA2 / CA1)</option>
+              <option value="sr">Independent SingleR Reference Labels</option>
+              <option value="lib">Library (Sham / CCI_Scr / CCI_TGFbetaR1_KO)</option>
+              <option value="dbl">Residual Multiplet Flag (scDblFinder)</option>
               <option value="dec">Ambient RNA Contamination % (decontX)</option>
-              <option value="umi">Sequencing Depth: log10(UMIs per Nucleus)</option>
+              <option value="umi">Sequencing Depth: log10(UMIs)</option>
             </select>
           </div>
           <div class="control-group">
-            <label><input type="checkbox" id="chk-singlet-only" /> Filter to scDblFinder singlets only (n = 32,238)</label>
+            <label><input type="checkbox" id="chk-singlet-only" /> Retain scDblFinder singlets only (n = 32,241)</label>
+            <label style="margin-top:6px;"><input type="checkbox" id="chk-unperturbed-only" /> Retain unperturbed Sham + CCI_Scr only (n = 18,223)</label>
           </div>
           <div id="atlas-summary-box" class="notice-box notice-teal">Loading 35,047 nuclei...</div>
           <div class="notice-box notice-info">
@@ -161,7 +163,7 @@
                   <th>Evidence Tier</th>
                   <th>Dominant Class (&tau;)</th>
                   <th>Peak Subfield</th>
-                  <th>Astro / OPC / Exc %</th>
+                  <th>Astro / OPC / Oligo / Exc %</th>
                   <th>PMID</th>
                 </tr>
               </thead>
@@ -186,9 +188,11 @@
             </select>
             <select id="flt-ot-stage">
               <option value="ALL">All Clinical Stages (220)</option>
-              <option value="Approved">Approved Drugs — Phase 4 (22)</option>
-              <option value="Clinical">Clinical Trials — Phase 2–3 (13)</option>
-              <option value="Tractable">Preclinical SM/AB Tractable (144)</option>
+              <option value="CNS">CNS / Neurological Drugs (25)</option>
+              <option value="Approved">Approved — Phase 4 (22)</option>
+              <option value="Clinical">Clinical — Phase 2–3 (13)</option>
+              <option value="Tractable">SM/AB Tractable (144)</option>
+              <option value="Untapped">Untapped Orthologs (41)</option>
             </select>
             <input type="text" id="flt-ot-q" placeholder="Search symbol or drug..." />
           </div>
@@ -219,10 +223,10 @@
           <div class="control-group">
             <label for="sel-qc-lib">Sequencing Library</label>
             <select id="sel-qc-lib">
-              <option value="CCI_TGFbetaR1_KO">CCI_TGFbetaR1_KO (16,824 nuclei; median 2,369 UMIs)</option>
-              <option value="All">All Combined (35,047 nuclei; median 3,223 UMIs)</option>
-              <option value="Sham">Sham (11,378 nuclei; median 3,894 UMIs)</option>
-              <option value="CCI_Scr">CCI_Scr (6,845 nuclei; median 6,215 UMIs)</option>
+              <option value="CCI_TGFbetaR1_KO">CCI + Tgfbr1-AAV (16,824; med 2,369 UMIs)</option>
+              <option value="All">All Pooled (35,047; med 3,223 UMIs)</option>
+              <option value="Sham">Sham (11,378; med 3,894 UMIs)</option>
+              <option value="CCI_Scr">CCI + Scr-AAV (6,845; med 6,215 UMIs)</option>
             </select>
           </div>
           <div class="control-group">
@@ -282,6 +286,7 @@
             <li><strong>Raw FASTQs &amp; 10x MEX/HDF5 Matrices:</strong> <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE333879" target="_blank">NCBI GEO GSE333879</a> (SRA <code>SRX33691010–SRX33691012</code>)</li>
             <li><strong>Reproducible Pipeline &amp; Offline Web Snapshot:</strong> <a href="https://doi.org/10.5281/zenodo.20508985" target="_blank">Zenodo Concept DOI 10.5281/zenodo.20508985</a></li>
             <li><strong>Interactive JSON Bundles (Direct Download):</strong>
+              <a href="data/cells_35047.json" download>cells_35047.json</a> ·
               <a href="data/genes_32285.json" download>genes_32285.json</a> ·
               <a href="data/translational_bundle.json" download>translational_bundle.json</a> ·
               <a href="data/qc_bundle.json" download>qc_bundle.json</a>
@@ -294,19 +299,20 @@
 
         <div class="card">
           <div class="card-title">Reference Label-Transfer &amp; Spatial Deconvolution Starter Code</div>
-          <div class="card-desc">Project chronic hippocampal cell-class and CA1–3/DG subfield annotations onto external scRNA-seq, snRNA-seq, or spatial transcriptomics datasets:</div>
-          <pre class="code-block"># R (Seurat v5): Anchor-based label transfer from TBI-HippoAtlas
+          <div class="card-desc">Build the Seurat v5 reference directly from public GEO GSE333879 matrices + metadata (with optional singlet and unperturbed reference filtering):</div>
+          <pre class="code-block"># R (Seurat v5): Construct reference from GEO GSE333879 &amp; transfer labels
 library(Seurat)
-ref &lt;- readRDS("novogene_atlas_annotated.rds")
-# Update legacy 'Pericyte' factor string to 'Vascular/Mural'
-ref$cell_class &lt;- ifelse(ref$novogene_celltype == "Pericyte",
-                         "Vascular/Mural", as.character(ref$novogene_celltype))
-# Retain high-confidence scDblFinder singlets for reference projection
-ref_clean &lt;- subset(ref, subset = scDblFinder_class == "singlet")
+meta &lt;- read.csv("per_nucleus_metadata.csv", row.names = "barcode")
+# Combine the three 10x HDF5/MEX matrices from GSE333879_RAW.tar
+cts  &lt;- Read10X_h5("GSM9776429_Sham_filtered_feature_bc_matrix.h5") # + GSM9776430/31
+ref  &lt;- CreateSeuratObject(counts = cts[, rownames(meta)], meta.data = meta)
+# Retain scDblFinder singlets (and optionally unperturbed Sham + CCI_Scr)
+ref_clean &lt;- subset(ref, subset = scDblFinder_class == "singlet" &amp;
+                    library %in% c("Sham", "CCI_Scr"))
+ref_clean &lt;- NormalizeData(ref_clean) |&gt; FindVariableFeatures() |&gt; ScaleData() |&gt; RunPCA()
 
-anchors &lt;- FindTransferAnchors(reference = ref_clean, query = query_obj,
-                               dims = 1:30, reference.assay = "integrated")
-pred &lt;- TransferData(anchorset = anchors, refdata = ref_clean$cell_class, dims = 1:30)
+anchors &lt;- FindTransferAnchors(reference = ref_clean, query = query_obj, dims = 1:30)
+pred &lt;- TransferData(anchorset = anchors, refdata = ref_clean$novogene_celltype, dims = 1:30)
 query_obj &lt;- AddMetaData(query_obj, metadata = pred)</pre>
         </div>
       </div>

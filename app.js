@@ -1,30 +1,37 @@
-/* TBI-HippoAtlas v1.0 Interactive Portal Engine (Zero-Backend Static WebGL + Plotly) */
+/* TBI-HippoAtlas v1.1 Interactive Portal Engine — Unified Okabe-Ito Style & Zero-Overlap Layout */
 (function () {
   "use strict";
 
   const PALETTE_CT = {
-    "Excitatory": "#1f4e78",
-    "Oligodendrocytes": "#008080",
-    "Inhibitory": "#d95f02",
-    "Microglia": "#c0392b",
-    "Astrocytes": "#27ae60",
-    "OPCs": "#8e44ad",
-    "Vascular/Mural": "#b9770e",
+    "Excitatory": "#0072B2",
+    "Inhibitory": "#56B4E9",
+    "Astrocytes": "#D55E00",
+    "Oligodendrocytes": "#009E73",
+    "OPCs": "#E69F00",
+    "Microglia": "#CC79A7",
+    "Vascular/Mural": "#7F7F7F",
     "All_Nuclei": "#111827"
   };
 
+  // Trisynaptic order: DG, CA3, CA2, CA1, Unassigned, Non-Excitatory
   const PALETTE_SUB = [
-    "#1d4ed8", // CA3
-    "#0f766e", // DG
-    "#c2410c", // CA1
-    "#7c3aed", // CA2
-    "#94a3b8", // Unassigned
-    "#e2e8f0"  // Non-Excitatory
+    "#009E73", // DG
+    "#0072B2", // CA3
+    "#CC79A7", // CA2
+    "#D55E00", // CA1
+    "#CBD5E1", // Unassigned
+    "#E5E7EB"  // Non-Excitatory
+  ];
+
+  const PALETTE_LIB = [
+    "#4E79A7", // Sham
+    "#F28E2B", // CCI_Scr
+    "#A05195"  // CCI_TGFbetaR1_KO
   ];
 
   const PALETTE_SR = [
-    "#1f4e78", "#008080", "#d95f02", "#27ae60", "#c0392b",
-    "#8e44ad", "#b9770e", "#2980b9", "#64748b", "#475569"
+    "#0072B2", "#009E73", "#CC79A7", "#D55E00", "#E69F00",
+    "#56B4E9", "#7F7F7F", "#4E79A7", "#94A3B8", "#64748B"
   ];
 
   const STATE = {
@@ -58,7 +65,7 @@
               Plotly.Plots.resize(el);
             }
           });
-        }, 40);
+        }, 50);
       });
     });
   }
@@ -86,6 +93,8 @@
     const proj = document.getElementById("sel-proj").value;
     const colorMode = document.getElementById("sel-color").value;
     const singletOnly = document.getElementById("chk-singlet-only").checked;
+    const unpertEl = document.getElementById("chk-unperturbed-only");
+    const unpertOnly = unpertEl ? unpertEl.checked : false;
 
     const xs = proj === "umap" ? c.umap_x : c.tsne_x;
     const ys = proj === "umap" ? c.umap_y : c.tsne_y;
@@ -95,33 +104,44 @@
     const keepIdx = [];
     for (let i = 0; i < c.n_nuclei; i++) {
       if (singletOnly && c.dbl[i] === 1) continue;
+      if (unpertOnly && c.lib[i] === 2) continue;
       keepIdx.push(i);
     }
 
     const traces = [];
-    if (colorMode === "ct" || colorMode === "sub" || colorMode === "sr" || colorMode === "dbl") {
+    if (colorMode === "ct" || colorMode === "sub" || colorMode === "sr" || colorMode === "lib" || colorMode === "dbl") {
       let labels = [];
       let colArr = [];
       let paletteFn = null;
+      let drawOrder = null;
+
       if (colorMode === "ct") {
         labels = c.cell_classes;
         colArr = c.ct;
-        paletteFn = (i, nm) => PALETTE_CT[nm] || "#475569";
+        paletteFn = (i, nm) => PALETTE_CT[nm] || "#7F7F7F";
       } else if (colorMode === "sub") {
         labels = c.subfields;
         colArr = c.sub;
         paletteFn = (i) => PALETTE_SUB[i % PALETTE_SUB.length];
+        // Draw Non-Excitatory (5) and Unassigned (4) FIRST so colored DG/CA3/CA2/CA1 sit cleanly ON TOP!
+        drawOrder = [5, 4, 0, 1, 2, 3];
       } else if (colorMode === "sr") {
         labels = c.singler_categories;
         colArr = c.sr;
         paletteFn = (i) => PALETTE_SR[i % PALETTE_SR.length];
+      } else if (colorMode === "lib") {
+        labels = ["Sham", "CCI + Scr-AAV", "CCI + Tgfbr1-AAV"];
+        colArr = c.lib;
+        paletteFn = (i) => PALETTE_LIB[i % PALETTE_LIB.length];
       } else {
         labels = ["Singlet (scDblFinder)", "Flagged Multiplet (scDblFinder)"];
         colArr = c.dbl;
-        paletteFn = (i) => (i === 0 ? "#0f766e" : "#dc2626");
+        paletteFn = (i) => (i === 0 ? "#CBD5E1" : "#BB3E03");
       }
 
-      labels.forEach((lbl, grpIdx) => {
+      const indicesToDraw = drawOrder || labels.map((_, idx) => idx);
+      indicesToDraw.forEach((grpIdx) => {
+        const lbl = labels[grpIdx];
         const gx = [];
         const gy = [];
         for (let k = 0; k < keepIdx.length; k++) {
@@ -132,7 +152,7 @@
           }
         }
         if (gx.length === 0) return;
-        const isBg = colorMode === "sub" && grpIdx === 5;
+        const isMuted = (colorMode === "sub" && grpIdx >= 4) || (colorMode === "dbl" && grpIdx === 0);
         traces.push({
           type: "scattergl",
           mode: "markers",
@@ -140,8 +160,8 @@
           x: gx,
           y: gy,
           marker: {
-            size: isBg ? 2.5 : 3.4,
-            opacity: isBg ? 0.32 : 0.78,
+            size: isMuted ? 2.4 : 3.5,
+            opacity: isMuted ? 0.35 : 0.85,
             color: paletteFn(grpIdx, lbl)
           },
           hovertemplate: `<b>${lbl}</b><br>${xTitle}: %{x:.2f}<br>${yTitle}: %{y:.2f}<extra></extra>`
@@ -166,9 +186,9 @@
         y: gy,
         marker: {
           size: 3.3,
-          opacity: 0.8,
+          opacity: 0.82,
           color: gz,
-          colorscale: colorMode === "dec" ? "YlOrRd" : "Viridis",
+          colorscale: "Viridis",
           showscale: true,
           colorbar: { title: cbarTitle, thickness: 14, len: 0.75 }
         },
@@ -177,18 +197,21 @@
     }
 
     const layout = {
-      margin: { l: 52, r: 20, t: 18, b: 46 },
+      margin: { l: 52, r: 18, t: 16, b: 46 },
       paper_bgcolor: "#ffffff",
-      plot_bgcolor: "#f8fafc",
-      xaxis: { title: xTitle, zeroline: false, gridcolor: "#e2e8f0" },
-      yaxis: { title: yTitle, zeroline: false, gridcolor: "#e2e8f0" },
+      plot_bgcolor: "#ffffff",
+      xaxis: { title: xTitle, zeroline: false, gridcolor: "#f1f5f9", mirror: true, linecolor: "#334155", linewidth: 1 },
+      yaxis: { title: yTitle, zeroline: false, gridcolor: "#f1f5f9", mirror: true, linecolor: "#334155", linewidth: 1 },
       legend: { orientation: "v", x: 1.01, y: 1, font: { size: 11.5 }, bgcolor: "rgba(255,255,255,0)" }
     };
 
     Plotly.react("plot-atlas", traces, layout, { responsive: true, displaylogo: false });
+    const filtersDesc = [];
+    if (singletOnly) filtersDesc.push("scDblFinder singlets");
+    if (unpertOnly) filtersDesc.push("unperturbed Sham + CCI_Scr");
     document.getElementById("atlas-summary-box").innerHTML =
       `<strong>Displaying ${fmtInt(keepIdx.length)} / 35,047 nuclei</strong> in ${proj.toUpperCase()} space ` +
-      (singletOnly ? "(filtered to scDblFinder singlets)." : "(complete post-QC release).");
+      (filtersDesc.length ? `(${filtersDesc.join("; ")}).` : "(complete post-QC release).");
   }
 
   function renderGeneModule() {
@@ -197,7 +220,7 @@
       .split(/[\s,;]+/)
       .map((s) => s.trim())
       .filter(Boolean)
-      .slice(0, 16);
+      .slice(0, 14);
 
     const matched = [];
     const zeroFound = [];
@@ -221,7 +244,7 @@
 
     const statusParts = [`<strong>${matched.length}</strong> detected gene(s) plotted`];
     if (zeroFound.length) statusParts.push(`0-UMI in mm10-2020-A: <code>${zeroFound.join(", ")}</code>`);
-    if (notFound.length) statusParts.push(`Unmatched token(s): <code>${notFound.join(", ")}</code>`);
+    if (notFound.length) statusParts.push(`Unmatched: <code>${notFound.join(", ")}</code>`);
     document.getElementById("gene-match-status").innerHTML = statusParts.join(" · ");
 
     if (matched.length === 0) return;
@@ -236,17 +259,16 @@
 
     matched.forEach((mSym) => {
       const rec = STATE.genes.detected_genes[mSym];
-      const [hSym, ortCat, tau, ctPct, ctMean, sbPct, sbMean] = rec;
-      const gLabel = hSym && hSym.toUpperCase() !== mSym.toUpperCase() ? `${mSym} (${hSym})` : mSym;
+      const [hSym, ortCat, tau, ctPct, ctMean, sbPct] = rec;
       cts.forEach((ctName, idx) => {
         const pct = ctPct[idx];
         const mn = ctMean[idx];
-        dx.push(gLabel);
+        dx.push(mSym);
         dy.push(ctName);
-        dSize.push(Math.max(4, Math.sqrt(pct) * 3.1));
+        dSize.push(Math.max(4.5, Math.sqrt(pct) * 2.9));
         dColor.push(Math.round(Math.log1p(mn) * 1000) / 1000);
         dHover.push(
-          `<b>${gLabel}</b> [${ortCat}, τ=${tau !== null ? tau.toFixed(3) : "NA"}]<br>` +
+          `<b>${mSym}</b> (Human: ${hSym || "—"}, τ=${tau !== null ? tau.toFixed(3) : "NA"})<br>` +
           `Class: ${ctName}<br>Detected: ${pct.toFixed(2)}%<br>Mean counts: ${mn.toFixed(3)}`
         );
       });
@@ -271,51 +293,50 @@
       marker: {
         size: dSize,
         color: dColor,
-        colorscale: "YlGnBu",
-        reversescale: false,
+        colorscale: [[0, "#f1f5f9"], [0.35, "#fdba74"], [1, "#BB3E03"]],
         showscale: true,
-        line: { width: 0.7, color: "#334155" },
-        colorbar: { title: "log1p(UMI)", thickness: 13, len: 0.82 }
+        line: { width: 0.6, color: "#334155" },
+        colorbar: { title: "log1p(UMI)", thickness: 12, len: 0.84 }
       }
     }], {
-      margin: { l: 125, r: 20, t: 14, b: 82 },
+      margin: { l: 118, r: 16, t: 12, b: 68 },
       paper_bgcolor: "#ffffff",
-      plot_bgcolor: "#f8fafc",
-      xaxis: { tickangle: -32, gridcolor: "#e2e8f0" },
-      yaxis: { autorange: "reversed", gridcolor: "#e2e8f0" }
+      plot_bgcolor: "#ffffff",
+      xaxis: { tickangle: -35, gridcolor: "#f1f5f9", mirror: true, linecolor: "#334155", linewidth: 1 },
+      yaxis: { autorange: "reversed", gridcolor: "#f1f5f9", mirror: true, linecolor: "#334155", linewidth: 1 }
     }, { responsive: true, displaylogo: false });
 
-    // Subfield heatmap across DG, CA3, CA2, CA1
     const sbs = STATE.genes.subfields; // ["DG", "CA3", "CA2", "CA1"]
     const zMat = sbs.map((_, sIdx) =>
       matched.map((mSym) => STATE.genes.detected_genes[mSym][5][sIdx])
     );
-    const xLabels = matched.map((mSym) => {
-      const h = STATE.genes.detected_genes[mSym][0];
-      return h && h.toUpperCase() !== mSym.toUpperCase() ? `${mSym}` : mSym;
-    });
 
     Plotly.react("plot-subfield", [{
       type: "heatmap",
-      x: xLabels,
+      x: matched,
       y: sbs,
       z: zMat,
-      colorscale: "Tealgrn",
-      colorbar: { title: "% Det", thickness: 11, len: 0.85 },
+      colorscale: "YlGnBu",
+      reversescale: true,
+      colorbar: { title: "% Det", thickness: 10, len: 0.85 },
       hovertemplate: "<b>%{x}</b> in <b>%{y}</b><br>Detected: %{z:.2f}%<extra></extra>"
     }], {
-      margin: { l: 55, r: 16, t: 14, b: 68 },
+      margin: { l: 48, r: 14, t: 12, b: 62 },
       paper_bgcolor: "#ffffff",
-      xaxis: { tickangle: -32 }
+      xaxis: { tickangle: -35 },
+      yaxis: { autorange: "reversed" }
     }, { responsive: true, displaylogo: false });
   }
 
   function renderHipposeqHeatmap() {
     if (!STATE.trans) return;
     const order = ["DG", "CA3", "CA2", "CA1"];
+    const prim = STATE.trans.hipposeq_concordance.filter(
+      (d) => !d.Validation_Mode || d.Validation_Mode === "Primary_Subfield_Informative_1148"
+    );
     const z = order.map((rSub) =>
       order.map((cSub) => {
-        const hit = STATE.trans.hipposeq_concordance.find(
+        const hit = prim.find(
           (d) => d.TBI_HippoAtlas_Subfield === rSub && d.Hipposeq_GSE74985_Subfield === cSub
         );
         return hit ? Number(hit.Spearman_rho) : 0;
@@ -334,24 +355,40 @@
       zmax: 0.8,
       colorscale: "RdBu",
       reversescale: true,
-      colorbar: { title: "Spearman ρ", thickness: 11, len: 0.85 },
+      colorbar: { title: "ρ", thickness: 10, len: 0.85 },
       hovertemplate: "%{y} vs %{x}<br>Spearman ρ = %{z:.3f}<extra></extra>"
     }], {
-      margin: { l: 82, r: 16, t: 14, b: 58 },
-      paper_bgcolor: "#ffffff"
+      margin: { l: 72, r: 12, t: 12, b: 56 },
+      paper_bgcolor: "#ffffff",
+      yaxis: { autorange: "reversed" }
     }, { responsive: true, displaylogo: false });
   }
 
   function renderTranslationalModule() {
     if (!STATE.trans) return;
     const bio = STATE.trans.biomarkers_12;
-    const cts = ["Excitatory", "Oligodendrocytes", "Inhibitory", "Microglia", "Astrocytes", "OPCs", "Vascular/Mural"];
+    const cts = ["Excitatory", "Inhibitory", "Astrocytes", "Oligodendrocytes", "OPCs", "Microglia", "Vascular/Mural"];
+
+    const POS_MAP = {
+      "MAPT": "top right",
+      "CHI3L1": "top right",
+      "S100B": "bottom left",
+      "ENO2": "bottom right",
+      "UCHL1": "top left",
+      "NEFL": "top right",
+      "NEFH": "top center",
+      "FABP7": "bottom left",
+      "ALDOC": "top left",
+      "PDGFRB": "bottom right",
+      "GFAP": "bottom right",
+      "TREM2": "top left"
+    };
 
     const bx = [];
     const by = [];
-    const bTxt = [];
     const bCol = [];
     const bSym = [];
+    const bPos = [];
     const bHover = [];
     const tbodyBio = document.querySelector("#tbl-biomarkers tbody");
     tbodyBio.innerHTML = "";
@@ -359,16 +396,18 @@
     bio.forEach((r) => {
       const maxPct = Math.max(...cts.map((c) => Number(r[`${c}_pct`] || 0)));
       const tau = Number(r.Cell_Class_Specificity_tau);
-      const isTierA = String(r.Evidence_Tier).includes("Tier_A") || String(r.Evidence_Tier).includes("Tier A");
+      const hTau = r.Human_Brain_tau !== null && r.Human_Brain_tau !== "" ? Number(r.Human_Brain_tau).toFixed(3) : "—";
+      const isTierA = String(r.Evidence_Tier).includes("Tier_A");
       bx.push(tau);
       by.push(maxPct);
-      bTxt.push(`${r.Mouse_Gene} (${r.Human_Ortholog})`);
       bCol.push(PALETTE_CT[r.Dominant_Cell_Class] || "#334155");
       bSym.push(isTierA ? "circle" : "diamond");
+      bPos.push(POS_MAP[r.Human_Ortholog] || "top center");
       bHover.push(
         `<b>${r.Mouse_Gene} / ${r.Human_Ortholog}</b><br>` +
-        `Tier: ${r.Evidence_Tier}<br>Dominant: ${r.Dominant_Cell_Class} (τ = ${tau.toFixed(3)})<br>` +
-        `Peak detection: ${maxPct.toFixed(1)}%`
+        `Mouse dominant: ${r.Dominant_Cell_Class} (τ = ${tau.toFixed(3)})<br>` +
+        `Human brain: ${r.Human_Dominant_Class || "—"} (τ = ${hTau})<br>` +
+        `Peak mouse detection: ${maxPct.toFixed(1)}%`
       );
 
       const pmids = String(r.Verified_PMIDs || "")
@@ -382,11 +421,11 @@
 
       const tr = document.createElement("tr");
       tr.innerHTML =
-        `<td><strong>${r.Mouse_Gene}</strong> / ${r.Human_Ortholog}</td>` +
-        `<td><span class="pill ${isTierA ? "pill-green" : "pill-blue"}">${isTierA ? "Tier A (Validated)" : "Tier B (Exploratory)"}</span></td>` +
-        `<td>${r.Dominant_Cell_Class} (<strong>${tau.toFixed(3)}</strong>)</td>` +
+        `<td><strong><em>${r.Mouse_Gene}</em></strong> / ${r.Human_Ortholog}</td>` +
+        `<td><span class="tag ${isTierA ? "tag-tierA" : "tag-tierB"}">${isTierA ? "Tier A" : "Tier B"}</span></td>` +
+        `<td>${r.Dominant_Cell_Class} (<strong>${tau.toFixed(3)}</strong>; Human τ=${hTau})</td>` +
         `<td>${r.Dominant_Excitatory_Subfield}</td>` +
-        `<td>${Number(r.Astrocytes_pct).toFixed(1)}% / ${Number(r.OPCs_pct).toFixed(1)}% / ${Number(r.Excitatory_pct).toFixed(1)}%</td>` +
+        `<td>${Number(r.Astrocytes_pct).toFixed(1)} / ${Number(r.OPCs_pct).toFixed(1)} / ${Number(r.Oligodendrocytes_pct).toFixed(1)} / ${Number(r.Excitatory_pct).toFixed(1)}%</td>` +
         `<td>${pmids}</td>`;
       tbodyBio.appendChild(tr);
     });
@@ -397,8 +436,8 @@
       x: bx,
       y: by,
       text: bio.map((r) => r.Human_Ortholog),
-      textposition: "top center",
-      textfont: { size: 10.5, color: "#1e293b" },
+      textposition: bPos,
+      textfont: { size: 10.2, color: "#0f172a" },
       customdata: bHover,
       hovertemplate: "%{customdata}<extra></extra>",
       marker: {
@@ -408,11 +447,11 @@
         line: { width: 1, color: "#0f172a" }
       }
     }], {
-      margin: { l: 55, r: 22, t: 18, b: 46 },
+      margin: { l: 52, r: 24, t: 16, b: 44 },
       paper_bgcolor: "#ffffff",
-      plot_bgcolor: "#f8fafc",
-      xaxis: { title: "Cell-Class Specificity Index (Yanai τ)", range: [0.55, 1.03], gridcolor: "#e2e8f0" },
-      yaxis: { title: "Peak Lineage Detection (%)", range: [0, 114], gridcolor: "#e2e8f0" },
+      plot_bgcolor: "#ffffff",
+      xaxis: { title: "Mouse Cell-Class Specificity (Yanai τ)", range: [0.56, 1.04], gridcolor: "#f1f5f9", mirror: true, linecolor: "#334155", linewidth: 1 },
+      yaxis: { title: "Peak Lineage Detection (%)", range: [-2, 98], gridcolor: "#f1f5f9", mirror: true, linecolor: "#334155", linewidth: 1 },
       showlegend: false
     }, { responsive: true, displaylogo: false });
 
@@ -432,31 +471,35 @@
       if (ctSel !== "ALL" && r.dominant_cell_class !== ctSel) return;
       const phase = Number(r.max_clinical_phase || 0);
       const statusStr = String(r.clinical_status || "");
+      const isCns = r.cns_neuro_indication_flag === true || r.cns_neuro_indication_flag === "True";
+
+      if (stSel === "CNS" && !isCns) return;
       if (stSel === "Approved" && phase !== 4) return;
       if (stSel === "Clinical" && !(phase === 2 || phase === 3)) return;
-      if (stSel === "Tractable" && !(phase === 0 && (r.sm_tractable === true || r.sm_tractable === "True" || r.ab_tractable === true || r.ab_tractable === "True"))) return;
+      if (stSel === "Tractable" && !statusStr.includes("Preclinical_Tractable")) return;
+      if (stSel === "Untapped" && !statusStr.includes("Untapped")) return;
 
       if (q) {
-        const hay = `${r.mouse_gene} ${r.human_symbol} ${r.representative_drugs} ${r.dominant_cell_class}`.toLowerCase();
+        const hay = `${r.mouse_gene} ${r.human_symbol} ${r.representative_drugs} ${r.cns_indication_examples || ""} ${r.dominant_cell_class}`.toLowerCase();
         if (!hay.includes(q)) return;
       }
 
-      let badgeCls = "pill-slate";
-      if (phase === 4) badgeCls = "pill-green";
-      else if (phase >= 2) badgeCls = "pill-amber";
-      else if (statusStr.includes("Tractable")) badgeCls = "pill-blue";
+      let badgeCls = "tag-sm";
+      if (phase === 4) badgeCls = "tag-p4";
+      else if (phase >= 2) badgeCls = "tag-p23";
 
       const sm = r.sm_tractable === true || r.sm_tractable === "True" ? "SM✓" : "SM–";
       const ab = r.ab_tractable === true || r.ab_tractable === "True" ? "AB✓" : "AB–";
       const ensUrl = r.human_ensembl_id ? `https://platform.opentargets.org/target/${r.human_ensembl_id}` : "#";
+      const cnsPill = isCns ? ` <span class="tag tag-tierA">CNS Ph${r.max_cns_clinical_phase}</span>` : "";
 
       const tr = document.createElement("tr");
       tr.innerHTML =
-        `<td><strong>${r.mouse_gene}</strong> &rarr; <a href="${ensUrl}" target="_blank" rel="noopener">${r.human_symbol}</a></td>` +
+        `<td style="white-space:nowrap;"><strong><em>${r.mouse_gene}</em></strong> &rarr; <a href="${ensUrl}" target="_blank" rel="noopener">${r.human_symbol}</a></td>` +
         `<td>${r.dominant_cell_class} (${Number(r.cell_class_tau_pub3dec).toFixed(3)})</td>` +
-        `<td><span class="pill ${badgeCls}">${statusStr}</span></td>` +
-        `<td><code>${sm} / ${ab}</code></td>` +
-        `<td>${r.representative_drugs || "—"}</td>`;
+        `<td><span class="tag ${badgeCls}">${statusStr}</span>${cnsPill}</td>` +
+        `<td style="white-space:nowrap;"><code>${sm}/${ab}</code></td>` +
+        `<td>${r.cns_indication_examples || r.representative_drugs || "—"}</td>`;
       tbody.appendChild(tr);
     });
   }
@@ -467,41 +510,41 @@
     const thr = Number(document.getElementById("sel-qc-thr").value);
     const rows = STATE.qc.umi_curve_224.filter((d) => d.Library === lib);
 
-    const groups = ["All_Nuclei", "Excitatory", "Inhibitory", "Astrocytes", "OPCs", "Vascular/Mural", "Microglia", "Oligodendrocytes"];
+    const groups = ["All_Nuclei", "Excitatory", "Inhibitory", "Astrocytes", "Oligodendrocytes", "OPCs", "Microglia", "Vascular/Mural"];
     const traces = groups.map((grp) => {
       const sub = rows.filter((r) => r.CellClass === grp).sort((a, b) => a.Threshold_UMI - b.Threshold_UMI);
       const isAll = grp === "All_Nuclei";
       return {
         type: "scatter",
         mode: "lines+markers",
-        name: grp === "All_Nuclei" ? "All Nuclei" : grp,
+        name: isAll ? "All Nuclei" : grp,
         x: sub.map((r) => Number(r.Threshold_UMI)),
         y: sub.map((r) => Number(r.Retained_Pct_of_Class)),
         line: {
           color: PALETTE_CT[grp] || "#334155",
-          width: isAll ? 3.2 : 2.1,
+          width: isAll ? 3.0 : 2.1,
           dash: isAll ? "dash" : "solid"
         },
-        marker: { size: isAll ? 7 : 6 },
+        marker: { size: isAll ? 6.5 : 5.5 },
         hovertemplate: `<b>${grp}</b> (${lib})<br>Threshold: %{x} UMIs<br>Retained: %{y:.2f}%<extra></extra>`
       };
     });
 
     Plotly.react("plot-umi-curve", traces, {
-      margin: { l: 55, r: 18, t: 16, b: 46 },
+      margin: { l: 52, r: 16, t: 28, b: 44 },
       paper_bgcolor: "#ffffff",
-      plot_bgcolor: "#f8fafc",
-      xaxis: { title: "UMI Threshold per Nucleus", gridcolor: "#e2e8f0" },
-      yaxis: { title: "Retained Nuclei (% of ≥500 Baseline)", range: [0, 106], gridcolor: "#e2e8f0" },
+      plot_bgcolor: "#ffffff",
+      xaxis: { title: "Minimum UMI Cutoff per Nucleus", gridcolor: "#f1f5f9", mirror: true, linecolor: "#334155", linewidth: 1 },
+      yaxis: { title: "Retained Nuclei (% of ≥500 Baseline)", range: [0, 105], gridcolor: "#f1f5f9", mirror: true, linecolor: "#334155", linewidth: 1 },
       shapes: [{
         type: "line",
         x0: thr,
         x1: thr,
         y0: 0,
-        y1: 104,
-        line: { color: "#dc2626", width: 1.6, dash: "dot" }
+        y1: 103,
+        line: { color: "#BB3E03", width: 1.6, dash: "dot" }
       }],
-      legend: { orientation: "h", y: 1.15, x: 0, font: { size: 11 } }
+      legend: { orientation: "h", y: 1.15, x: 0, font: { size: 10.8 } }
     }, { responsive: true, displaylogo: false });
 
     const allRow = rows.find((r) => r.CellClass === "All_Nuclei" && Number(r.Threshold_UMI) === thr);
@@ -513,8 +556,8 @@
         : "N/A (baseline)";
       document.getElementById("qc-readout-box").innerHTML =
         `<strong>${lib} @ ${allRow.Rule} UMIs:</strong> Overall retained <strong>${fmtInt(allRow.Retained_Nuclei)} / ${fmtInt(allRow.Baseline_Nuclei)} (${Number(allRow.Retained_Pct_of_Class).toFixed(2)}%)</strong> · ` +
-        `Oligodendrocytes retained <strong>${Number(oliRow.Retained_Pct_of_Class).toFixed(2)}%</strong> · ` +
-        `Microglia retained <strong>${Number(micRow.Retained_Pct_of_Class).toFixed(2)}%</strong> · ` +
+        `Oligodendrocytes <strong>${Number(oliRow.Retained_Pct_of_Class).toFixed(2)}%</strong> · ` +
+        `Microglia <strong>${Number(micRow.Retained_Pct_of_Class).toFixed(2)}%</strong> · ` +
         `Median decontX retained <strong>${Number(allRow.Median_decontX_Retained_Pct).toFixed(2)}%</strong> vs. excluded <strong>${decExcl}</strong>.`;
     }
   }
@@ -530,10 +573,10 @@
       tr.innerHTML =
         `<td><code>${r.Probe_ID}</code></td>` +
         `<td>${r.Cassette_or_ChrM_Pos_nt}</td>` +
-        `<td>${r.Dist_Upstream_of_AATAAA_nt !== "" ? r.Dist_Upstream_of_AATAAA_nt + " nt" : "mtRNA +Ctrl"}</td>` +
+        `<td>${r.Dist_Upstream_of_AATAAA_nt !== null && r.Dist_Upstream_of_AATAAA_nt !== "" ? r.Dist_Upstream_of_AATAAA_nt + " nt" : "mtRNA +Ctrl"}</td>` +
         `<td><code>${r.Probe_23mer_Sequence}</code></td>` +
         `<td>${r.Region_Description}</td>` +
-        `<td><span class="pill ${isCtrl ? "pill-green" : "pill-slate"}">${fmtInt(hits)}</span></td>`;
+        `<td><span class="tag ${isCtrl ? "tag-tierA" : "tag-sm"}">${fmtInt(hits)}</span></td>`;
       tbody.appendChild(tr);
     });
   }
@@ -579,6 +622,8 @@
       document.getElementById("sel-proj").addEventListener("change", renderAtlas);
       document.getElementById("sel-color").addEventListener("change", renderAtlas);
       document.getElementById("chk-singlet-only").addEventListener("change", renderAtlas);
+      const unpChk = document.getElementById("chk-unperturbed-only");
+      if (unpChk) unpChk.addEventListener("change", renderAtlas);
 
       document.getElementById("btn-run-gene").addEventListener("click", renderGeneModule);
       document.getElementById("btn-dl-gene").addEventListener("click", exportQueriedCsv);

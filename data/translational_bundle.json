@@ -73,7 +73,16 @@
       "CA2_pct": 0.49,
       "CA2_mean": 0.0049,
       "CA1_pct": 0.7,
-      "CA1_mean": 0.0073
+      "CA1_mean": 0.0073,
+      "Human_Excitatory_nCPM": 2.4,
+      "Human_Inhibitory_nCPM": 1.9,
+      "Human_Astrocytes_nCPM": 800.6,
+      "Human_Oligodendrocytes_nCPM": 14.5,
+      "Human_OPCs_nCPM": 21.8,
+      "Human_Microglia_nCPM": 18.8,
+      "Human_Vascular/Mural_nCPM": 1.05,
+      "Human_Brain_tau": 0.987,
+      "Human_Dominant_Class": "Astrocytes"
     },
     {
       "Mouse_Gene": "Uchl1",
@@ -106,7 +115,16 @@
       "CA2_pct": 38.15,
       "CA2_mean": 0.5381,
       "CA1_pct": 36.04,
-      "CA1_mean": 0.492
+      "CA1_mean": 0.492,
+      "Human_Excitatory_nCPM": 201.5,
+      "Human_Inhibitory_nCPM": 208.6,
+      "Human_Astrocytes_nCPM": 21.7,
+      "Human_Oligodendrocytes_nCPM": 60.1,
+      "Human_OPCs_nCPM": 53.5,
+      "Human_Microglia_nCPM": 27.7,
+      "Human_Vascular/Mural_nCPM": 4.35,
+      "Human_Brain_tau": 0.705,
+      "Human_Dominant_Class": "Inhibitory"
     },
     {
       "Mouse_Gene": "Nefl",
@@ -139,7 +157,16 @@
       "CA2_pct": 12.82,
       "CA2_mean": 0.155,
       "CA1_pct": 12.99,
-      "CA1_mean": 0.1536
+      "CA1_mean": 0.1536,
+      "Human_Excitatory_nCPM": 77.8,
+      "Human_Inhibitory_nCPM": 54.0,
+      "Human_Astrocytes_nCPM": 7.0,
+      "Human_Oligodendrocytes_nCPM": 11.6,
+      "Human_OPCs_nCPM": 5.8,
+      "Human_Microglia_nCPM": 13.0,
+      "Human_Vascular/Mural_nCPM": 0.55,
+      "Human_Brain_tau": 0.803,
+      "Human_Dominant_Class": "Excitatory"
     },
     {
       "Mouse_Gene": "Mapt",
@@ -172,7 +199,16 @@
       "CA2_pct": 80.84,
       "CA2_mean": 2.6112,
       "CA1_pct": 80.78,
-      "CA1_mean": 2.304
+      "CA1_mean": 2.304,
+      "Human_Excitatory_nCPM": 327.6,
+      "Human_Inhibitory_nCPM": 256.5,
+      "Human_Astrocytes_nCPM": 302.5,
+      "Human_Oligodendrocytes_nCPM": 387.2,
+      "Human_OPCs_nCPM": 242.1,
+      "Human_Microglia_nCPM": 7.3,
+      "Human_Vascular/Mural_nCPM": 1.65,
+      "Human_Brain_tau": 0.51,
+      "Human_Dominant_Class": "Oligodendrocytes"
     },
     {
       "Mouse_Gene": "S100b",
@@ -205,7 +241,16 @@
       "CA2_pct": 7.14,
       "CA2_mean": 0.0877,
       "CA1_pct": 5.29,
-      "CA1_mean": 0.0581
+      "CA1_mean": 0.0581,
+      "Human_Excitatory_nCPM": 7.4,
+      "Human_Inhibitory_nCPM": 4.9,
+      "Human_Astrocytes_nCPM": 262.5,
+      "Human_Oligodendrocytes_nCPM": 524.4,
+      "Human_OPCs_nCPM": 207.5,
+      "Human_Microglia_nCPM": 41.6,
+      "Human_Vascular/Mural_nCPM": 1.95,
+      "Human_Brain_tau": 0.833,
+      "Human_Dominant_Class": "Oligodendrocytes"
     },
     {
       "Mouse_Gene": "Eno2",
@@ -238,7 +283,16 @@
       "CA2_pct": 34.58,
       "CA2_mean": 0.4683,
       "CA1_pct": 33.67,
-      "CA1_mean": 0.445
+      "CA1_mean": 0.445,
+      "Human_Excitatory_nCPM": 169.4,
+      "Human_Inhibitory_nCPM": 126.8,
+      "Human_Astrocytes_nCPM": 43.2,
+      "Human_Oligodendrocytes_nCPM": 33.6,
+      "Human_OPCs_nCPM": 25.1,
+      "Human_Microglia_nCPM": 10.1,
+      "Human_Vascular/Mural_nCPM": 12.25,
+      "Human_Brain_tau": 0.753,
+      "Human_Dominant_Class": "Excitatory"
     },
     {
       "Mouse_Gene": "Aldoc",
@@ -271,7 +325,16 @@
       "CA2_pct": 2.68,
       "CA2_mean": 0.0276,
       "CA1_pct": 2.68,
-      "CA1_mean": 0.0299
+      "CA1_mean": 0.0299,
+      "Human_Excitatory_nCPM": 34.6,
+      "Human_Inhibitory_nCPM": 39.5,
+      "Human_Astrocytes_nCPM": 108.6,
+      "Human_Oligodendrocytes_nCPM": 13.4,
+      "Human_OPCs_nCPM": 47.2,
+      "Human_Microglia_nCPM": 7.8,
+      "Human_Vascular/Mural_nCPM": 1.35,
+      "Human_Brain_tau": 0.779,
+      "Human_Dominant_Class": "Astrocytes"
     },
     {
       "Mouse_Gene": "Fabp7",
@@ -304,7 +367,16 @@
       "CA2_pct": 0.73,
       "CA2_mean": 0.0073,
       "CA1_pct": 0.56,
-      "CA1_mean": 0.0056
+      "CA1_mean": 0.0056,
+      "Human_Excitatory_nCPM": 24.9,
+      "Human_Inhibitory_nCPM": 2.3,
+      "Human_Astrocytes_nCPM": 18.6,
+      "Human_Oligodendrocytes_nCPM": 2.3,
+      "Human_OPCs_nCPM": 46.2,
+      "Human_Microglia_nCPM": 1.2,
+      "Human_Vascular/Mural_nCPM": 0.05,
+      "Human_Brain_tau": 0.822,
+      "Human_Dominant_Class": "OPCs"
     },
     {
       "Mouse_Gene": "Chil1",
@@ -337,7 +409,16 @@
       "CA2_pct": 1.3,
       "CA2_mean": 0.0138,
       "CA1_pct": 0.91,
-      "CA1_mean": 0.0094
+      "CA1_mean": 0.0094,
+      "Human_Excitatory_nCPM": 0.9,
+      "Human_Inhibitory_nCPM": 0.2,
+      "Human_Astrocytes_nCPM": 34.5,
+      "Human_Oligodendrocytes_nCPM": 0.5,
+      "Human_OPCs_nCPM": 0.4,
+      "Human_Microglia_nCPM": 8.5,
+      "Human_Vascular/Mural_nCPM": 1.15,
+      "Human_Brain_tau": 0.944,
+      "Human_Dominant_Class": "Astrocytes"
     },
     {
       "Mouse_Gene": "Trem2",
@@ -370,7 +451,16 @@
       "CA2_pct": 1.22,
       "CA2_mean": 0.0122,
       "CA1_pct": 0.87,
-      "CA1_mean": 0.0118
+      "CA1_mean": 0.0118,
+      "Human_Excitatory_nCPM": 0.0,
+      "Human_Inhibitory_nCPM": 0.0,
+      "Human_Astrocytes_nCPM": 0.2,
+      "Human_Oligodendrocytes_nCPM": 0.4,
+      "Human_OPCs_nCPM": 0.1,
+      "Human_Microglia_nCPM": 108.0,
+      "Human_Vascular/Mural_nCPM": 0.65,
+      "Human_Brain_tau": 0.998,
+      "Human_Dominant_Class": "Microglia"
     },
     {
       "Mouse_Gene": "Pdgfrb",
@@ -403,7 +493,16 @@
       "CA2_pct": 0.97,
       "CA2_mean": 0.0097,
       "CA1_pct": 1.11,
-      "CA1_mean": 0.0136
+      "CA1_mean": 0.0136,
+      "Human_Excitatory_nCPM": 2.6,
+      "Human_Inhibitory_nCPM": 0.8,
+      "Human_Astrocytes_nCPM": 139.3,
+      "Human_Oligodendrocytes_nCPM": 2.0,
+      "Human_OPCs_nCPM": 11.3,
+      "Human_Microglia_nCPM": 0.5,
+      "Human_Vascular/Mural_nCPM": 411.2,
+      "Human_Brain_tau": 0.937,
+      "Human_Dominant_Class": "Vascular/Mural"
     },
     {
       "Mouse_Gene": "Nefh",
@@ -436,7 +535,16 @@
       "CA2_pct": 1.87,
       "CA2_mean": 0.0187,
       "CA1_pct": 1.81,
-      "CA1_mean": 0.0188
+      "CA1_mean": 0.0188,
+      "Human_Excitatory_nCPM": 14.9,
+      "Human_Inhibitory_nCPM": 15.4,
+      "Human_Astrocytes_nCPM": 2.6,
+      "Human_Oligodendrocytes_nCPM": 2.5,
+      "Human_OPCs_nCPM": 1.1,
+      "Human_Microglia_nCPM": 3.3,
+      "Human_Vascular/Mural_nCPM": 1.0,
+      "Human_Brain_tau": 0.725,
+      "Human_Dominant_Class": "Inhibitory"
     }
   ],
   "druggable_targets_220": [
@@ -463,7 +571,13 @@
       "unique_clinical_drugs": 30,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "DEXTROMETHORPHAN POLISTIREX; ESKETAMINE HYDROCHLORIDE; ACAMPROSATE CALCIUM"
+      "representative_drugs": "DEXTROMETHORPHAN POLISTIREX; ESKETAMINE HYDROCHLORIDE; ACAMPROSATE CALCIUM",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.853",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "ACAMPROSATE CALCIUM (alcohol dependence); AMANTADINE HYDROCHLORIDE (Parkinson disease)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000029088",
@@ -488,7 +602,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.727",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022454",
@@ -513,7 +633,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.925",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000024617",
@@ -538,7 +664,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.889",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000021313",
@@ -563,7 +695,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.818",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000056427",
@@ -588,7 +726,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.843",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000061751",
@@ -613,7 +757,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.663",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000025658",
@@ -638,7 +788,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.817",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000028399",
@@ -663,7 +819,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.675",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000036815",
@@ -688,7 +850,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.898",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000070570",
@@ -713,7 +881,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.964",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000032503",
@@ -738,7 +912,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.668",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000002107",
@@ -763,7 +943,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.626",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000032452",
@@ -788,7 +974,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.856",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000004110",
@@ -813,7 +1005,13 @@
       "unique_clinical_drugs": 10,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "BEPRIDIL; PHLOROGLUCINOL; IMAGABALIN"
+      "representative_drugs": "BEPRIDIL; PHLOROGLUCINOL; IMAGABALIN",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.784",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 3,
+      "cns_indication_examples": "IMAGABALIN (generalized anxiety disorder); ATAGABALIN (insomnia)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000028519",
@@ -838,7 +1036,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.718",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000034040",
@@ -863,7 +1067,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.875",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000043301",
@@ -888,7 +1098,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.841",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000033676",
@@ -913,7 +1129,13 @@
       "unique_clinical_drugs": 74,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "ETIFOXINE; GLUTETHIMIDE; ACAMPROSATE CALCIUM"
+      "representative_drugs": "ETIFOXINE; GLUTETHIMIDE; ACAMPROSATE CALCIUM",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.76",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "ACAMPROSATE CALCIUM (alcohol dependence); BUTABARBITAL (insomnia)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000041014",
@@ -938,7 +1160,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.77",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000027419",
@@ -963,7 +1191,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.803",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000030209",
@@ -988,7 +1222,13 @@
       "unique_clinical_drugs": 31,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "ACAMPROSATE CALCIUM; ESKETAMINE HYDROCHLORIDE; ORPHENADRINE HYDROCHLORIDE"
+      "representative_drugs": "ACAMPROSATE CALCIUM; ESKETAMINE HYDROCHLORIDE; ORPHENADRINE HYDROCHLORIDE",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.817",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "ACAMPROSATE CALCIUM (alcohol dependence); AMANTADINE HYDROCHLORIDE (Parkinson disease)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000040640",
@@ -1013,7 +1253,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.771",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000040118",
@@ -1038,7 +1284,13 @@
       "unique_clinical_drugs": 12,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "BEPRIDIL; PHLOROGLUCINOL; MIROGABALIN BESYLATE"
+      "representative_drugs": "BEPRIDIL; PHLOROGLUCINOL; MIROGABALIN BESYLATE",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.584",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "MIROGABALIN BESYLATE (diabetic neuropathy); IMAGABALIN (generalized anxiety disorder)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000027777",
@@ -1063,7 +1315,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.803",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000059187",
@@ -1088,7 +1346,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.846",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000049336",
@@ -1113,7 +1377,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.762",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000053825",
@@ -1138,7 +1408,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.628",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000026163",
@@ -1163,7 +1439,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.873",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000053025",
@@ -1188,7 +1470,13 @@
       "unique_clinical_drugs": 1,
       "max_clinical_phase": 3,
       "clinical_status": "Clinical_Trial (Phase 3)",
-      "representative_drugs": "PADSEVONIL"
+      "representative_drugs": "PADSEVONIL",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.951",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 3,
+      "cns_indication_examples": "PADSEVONIL (epilepsy)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000031425",
@@ -1213,7 +1501,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.991",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000032841",
@@ -1238,7 +1532,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.949",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000032517",
@@ -1263,7 +1563,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.996",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000027375",
@@ -1288,7 +1594,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.961",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000041607",
@@ -1313,7 +1625,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.975",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000076439",
@@ -1338,7 +1656,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.992",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000033740",
@@ -1363,7 +1687,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.991",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000032554",
@@ -1388,7 +1718,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.982",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000036634",
@@ -1413,7 +1749,13 @@
       "unique_clinical_drugs": 1,
       "max_clinical_phase": 2,
       "clinical_status": "Clinical_Trial (Phase 2)",
-      "representative_drugs": "REFANEZUMAB"
+      "representative_drugs": "REFANEZUMAB",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.992",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 2,
+      "cns_indication_examples": "REFANEZUMAB (stroke disorder)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000030994",
@@ -1438,7 +1780,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.94",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000037625",
@@ -1463,7 +1811,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.991",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000020774",
@@ -1488,7 +1842,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.974",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000027562",
@@ -1513,7 +1873,13 @@
       "unique_clinical_drugs": 11,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "DICHLORPHENAMIDE; ACETAZOLAMIDE SODIUM; POLMACOXIB"
+      "representative_drugs": "DICHLORPHENAMIDE; ACETAZOLAMIDE SODIUM; POLMACOXIB",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.948",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "DICHLORPHENAMIDE (paramyotonia congenita of Von Eulenburg)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000027858",
@@ -1538,7 +1904,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.756",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000028525",
@@ -1563,7 +1935,13 @@
       "unique_clinical_drugs": 28,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "DYPHYLLINE; ENSIFENTRINE; AMLEXANOX"
+      "representative_drugs": "DYPHYLLINE; ENSIFENTRINE; AMLEXANOX",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.814",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "IBUDILAST (amyotrophic lateral sclerosis); ROLIPRAM (multiple sclerosis symptom measurement)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000028677",
@@ -1588,7 +1966,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.985",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000092274",
@@ -1606,14 +1990,20 @@
       "max_cell_class_pct_detected": 82.22,
       "dominant_subfield": "CA1",
       "subfield_tau_4way": 0.1944,
-      "rank_score": 3.7388100021259354,
+      "rank_score": 3.738810002125936,
       "ot_data_version": 26.09,
       "sm_tractable": false,
       "ab_tractable": false,
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Unmapped",
+      "human_brain_tau": "",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000039904",
@@ -1638,7 +2028,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.986",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000091712",
@@ -1663,7 +2059,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.93",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000032854",
@@ -1681,14 +2083,20 @@
       "max_cell_class_pct_detected": 61.79,
       "dominant_subfield": "CA1",
       "subfield_tau_4way": 0.2764,
-      "rank_score": 3.6918699168473834,
+      "rank_score": 3.691869916847384,
       "ot_data_version": 26.09,
       "sm_tractable": true,
       "ab_tractable": true,
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.969",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022425",
@@ -1713,7 +2121,13 @@
       "unique_clinical_drugs": 1,
       "max_clinical_phase": 3,
       "clinical_status": "Clinical_Trial (Phase 3)",
-      "representative_drugs": "ZIRITAXESTAT"
+      "representative_drugs": "ZIRITAXESTAT",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.974",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000060716",
@@ -1738,7 +2152,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.966",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000036777",
@@ -1763,7 +2183,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.99",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000004894",
@@ -1788,7 +2214,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.961",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000025584",
@@ -1813,7 +2245,13 @@
       "unique_clinical_drugs": 4,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "FLAVOXATE HYDROCHLORIDE; PENTOXIFYLLINE; DIPYRIDAMOLE"
+      "representative_drugs": "FLAVOXATE HYDROCHLORIDE; PENTOXIFYLLINE; DIPYRIDAMOLE",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.871",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000019996",
@@ -1838,7 +2276,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.902",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000038349",
@@ -1863,7 +2307,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.885",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000034488",
@@ -1888,7 +2338,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.888",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000033579",
@@ -1913,7 +2369,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.958",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022548",
@@ -1938,7 +2400,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.812",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000034813",
@@ -1963,7 +2431,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.922",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000062209",
@@ -1988,7 +2462,13 @@
       "unique_clinical_drugs": 15,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "AFATINIB DIMALEATE; NERATINIB MALEATE; DACOMITINIB"
+      "representative_drugs": "AFATINIB DIMALEATE; NERATINIB MALEATE; DACOMITINIB",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.585",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "AFATINIB DIMALEATE (glioma); DACOMITINIB (glioblastoma)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000096914",
@@ -2013,7 +2493,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.892",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000039419",
@@ -2038,7 +2524,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.793",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000055026",
@@ -2063,7 +2555,13 @@
       "unique_clinical_drugs": 71,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "HALAZEPAM; TRICLOFOS SODIUM; ETIFOXINE"
+      "representative_drugs": "HALAZEPAM; TRICLOFOS SODIUM; ETIFOXINE",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.892",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "ACAMPROSATE CALCIUM (alcohol dependence); BUTABARBITAL (insomnia)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000026787",
@@ -2088,7 +2586,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.991",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000066392",
@@ -2113,7 +2617,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.785",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000052551",
@@ -2138,7 +2648,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.756",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000039607",
@@ -2163,7 +2679,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.683",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000054162",
@@ -2188,7 +2710,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.847",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000021268",
@@ -2213,7 +2741,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Unmapped",
+      "human_brain_tau": "",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000046178",
@@ -2231,14 +2765,20 @@
       "max_cell_class_pct_detected": 90.38,
       "dominant_subfield": "CA2",
       "subfield_tau_4way": 0.4748,
-      "rank_score": 3.9434242640004182,
+      "rank_score": 3.943424264000418,
       "ot_data_version": 26.09,
       "sm_tractable": false,
       "ab_tractable": true,
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.917",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000051527",
@@ -2263,7 +2803,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Undetected",
+      "human_brain_tau": "",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000039488",
@@ -2288,7 +2834,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.779",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000044349",
@@ -2313,7 +2865,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Unmapped",
+      "human_brain_tau": "",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000037610",
@@ -2338,7 +2896,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.95",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000035681",
@@ -2363,7 +2927,13 @@
       "unique_clinical_drugs": 6,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "TEDISAMIL; AMIFAMPRIDINE PHOSPHATE; GUANIDINE HYDROCHLORIDE"
+      "representative_drugs": "TEDISAMIL; AMIFAMPRIDINE PHOSPHATE; GUANIDINE HYDROCHLORIDE",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.907",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "AMIFAMPRIDINE (myasthenia gravis); AMIFAMPRIDINE PHOSPHATE (Lambert-Eaton myasthenic syndrome)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000023868",
@@ -2388,7 +2958,13 @@
       "unique_clinical_drugs": 6,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "IBUDILAST; BALIPODECT; MARDEPODECT"
+      "representative_drugs": "IBUDILAST; BALIPODECT; MARDEPODECT",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.839",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "IBUDILAST (amyotrophic lateral sclerosis); BALIPODECT (schizophrenia)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000027016",
@@ -2413,7 +2989,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.811",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000070880",
@@ -2438,7 +3020,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.903",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022523",
@@ -2463,7 +3051,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.74",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000025892",
@@ -2488,7 +3082,13 @@
       "unique_clinical_drugs": 13,
       "max_clinical_phase": 2,
       "clinical_status": "Clinical_Trial (Phase 2)",
-      "representative_drugs": "OSAVAMPATOR; CX1739; MIBAMPATOR"
+      "representative_drugs": "OSAVAMPATOR; CX1739; MIBAMPATOR",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.767",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 2,
+      "cns_indication_examples": "BECAMPANEL (epilepsy); CX1739 (attention deficit-hyperactivity disorder)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022935",
@@ -2513,7 +3113,13 @@
       "unique_clinical_drugs": 4,
       "max_clinical_phase": 2,
       "clinical_status": "Clinical_Trial (Phase 2)",
-      "representative_drugs": "SELURAMPANEL; TEZAMPANEL ANHYDROUS; TEZAMPANEL"
+      "representative_drugs": "SELURAMPANEL; TEZAMPANEL ANHYDROUS; TEZAMPANEL",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.806",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 2,
+      "cns_indication_examples": "SELURAMPANEL (epilepsy); TEZAMPANEL ANHYDROUS (migraine disorder)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000037771",
@@ -2538,7 +3144,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.983",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000024524",
@@ -2563,7 +3175,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.888",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000051951",
@@ -2588,7 +3206,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.788",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022883",
@@ -2613,7 +3237,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.821",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000054728",
@@ -2638,7 +3268,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.899",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000025326",
@@ -2663,7 +3299,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.431",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000008489",
@@ -2688,7 +3330,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.845",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000021665",
@@ -2713,7 +3361,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.434",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000026288",
@@ -2738,7 +3392,13 @@
       "unique_clinical_drugs": 1,
       "max_clinical_phase": 3,
       "clinical_status": "Clinical_Trial (Phase 3)",
-      "representative_drugs": "ROSIPTOR"
+      "representative_drugs": "ROSIPTOR",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.994",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000036896",
@@ -2763,7 +3423,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.996",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000036887",
@@ -2788,7 +3454,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.998",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000038642",
@@ -2813,7 +3485,13 @@
       "unique_clinical_drugs": 1,
       "max_clinical_phase": 2,
       "clinical_status": "Clinical_Trial (Phase 2)",
-      "representative_drugs": "PETESICATIB"
+      "representative_drugs": "PETESICATIB",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.947",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000036905",
@@ -2838,7 +3516,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.993",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000021423",
@@ -2863,7 +3547,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.998",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000024621",
@@ -2888,7 +3578,13 @@
       "unique_clinical_drugs": 21,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "AXATILIMAB; PAZOPANIB HYDROCHLORIDE; PEXIDARTINIB HYDROCHLORIDE"
+      "representative_drugs": "AXATILIMAB; PAZOPANIB HYDROCHLORIDE; PEXIDARTINIB HYDROCHLORIDE",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.995",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "PAZOPANIB HYDROCHLORIDE (von Hippel-Lindau disease); VATALANIB (von Hippel-Lindau disease)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000018654",
@@ -2913,7 +3609,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.998",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000052085",
@@ -2938,7 +3640,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.995",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000052336",
@@ -2963,7 +3671,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.999",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000048163",
@@ -2988,7 +3702,13 @@
       "unique_clinical_drugs": 1,
       "max_clinical_phase": 2,
       "clinical_status": "Clinical_Trial (Phase 2)",
-      "representative_drugs": "NEIHULIZUMAB"
+      "representative_drugs": "NEIHULIZUMAB",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.996",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022148",
@@ -3013,7 +3733,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.997",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000026786",
@@ -3038,7 +3764,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.999",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000029919",
@@ -3063,7 +3795,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.996",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000036908",
@@ -3088,7 +3826,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.961",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000028859",
@@ -3113,7 +3857,13 @@
       "unique_clinical_drugs": 10,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "BALUGRASTIM; LIPEGFILGRASTIM; EFBEMALENOGRASTIM ALFA"
+      "representative_drugs": "BALUGRASTIM; LIPEGFILGRASTIM; EFBEMALENOGRASTIM ALFA",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.998",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000021190",
@@ -3138,7 +3888,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.601",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000030737",
@@ -3163,7 +3919,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.991",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000040229",
@@ -3188,7 +3950,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.99",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022952",
@@ -3213,7 +3981,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.973",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000035697",
@@ -3238,7 +4012,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.987",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000020101",
@@ -3263,7 +4043,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.919",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000028581",
@@ -3288,7 +4074,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.987",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022817",
@@ -3313,7 +4105,13 @@
       "unique_clinical_drugs": 3,
       "max_clinical_phase": 3,
       "clinical_status": "Clinical_Trial (Phase 3)",
-      "representative_drugs": "CILENGITIDE; INTETUMUMAB; ABITUZUMAB"
+      "representative_drugs": "CILENGITIDE; INTETUMUMAB; ABITUZUMAB",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.769",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 3,
+      "cns_indication_examples": "CILENGITIDE (glioblastoma)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000055541",
@@ -3338,7 +4136,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.998",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000023992",
@@ -3363,7 +4167,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.998",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000007891",
@@ -3388,7 +4198,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.465",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000030671",
@@ -3413,7 +4229,13 @@
       "unique_clinical_drugs": 11,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "ENOXIMONE; ANAGRELIDE HYDROCHLORIDE; OXTRIPHYLLINE"
+      "representative_drugs": "ENOXIMONE; ANAGRELIDE HYDROCHLORIDE; OXTRIPHYLLINE",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.716",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000020143",
@@ -3438,7 +4260,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.985",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000005089",
@@ -3463,7 +4291,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.976",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000005360",
@@ -3488,7 +4322,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.855",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000050953",
@@ -3513,7 +4353,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.965",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000028517",
@@ -3538,7 +4384,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.715",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000054252",
@@ -3563,7 +4415,13 @@
       "unique_clinical_drugs": 25,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "NINTEDANIB ESYLATE; INFIGRATINIB PHOSPHATE; E-7090"
+      "representative_drugs": "NINTEDANIB ESYLATE; INFIGRATINIB PHOSPHATE; E-7090",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.975",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "ERDAFITINIB (glioma); FUTIBATINIB (glioma)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000039375",
@@ -3588,7 +4446,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.579",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000048960",
@@ -3613,7 +4477,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.817",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022112",
@@ -3638,7 +4508,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.931",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000030307",
@@ -3663,7 +4539,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.946",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000045092",
@@ -3688,7 +4570,13 @@
       "unique_clinical_drugs": 14,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "SIPONIMOD; ETRASIMOD; PONESIMOD"
+      "representative_drugs": "SIPONIMOD; ETRASIMOD; PONESIMOD",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.917",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "FINGOLIMOD HYDROCHLORIDE (multiple sclerosis symptom measurement); FINGOLIMOD LAURYL SULFATE (multiple sclerosis symptom measurement)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000036192",
@@ -3713,7 +4601,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.936",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000032883",
@@ -3738,7 +4632,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.332",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022037",
@@ -3763,7 +4663,13 @@
       "unique_clinical_drugs": 2,
       "max_clinical_phase": 3,
       "clinical_status": "Clinical_Trial (Phase 3)",
-      "representative_drugs": "CUSTIRSEN; CUSTIRSEN SODIUM"
+      "representative_drugs": "CUSTIRSEN; CUSTIRSEN SODIUM",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.869",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000025931",
@@ -3788,7 +4694,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.871",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000036949",
@@ -3813,7 +4725,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.992",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000052430",
@@ -3838,7 +4756,13 @@
       "unique_clinical_drugs": 2,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": "DIBOTERMIN ALFA; EPTOTERMIN ALFA"
+      "representative_drugs": "DIBOTERMIN ALFA; EPTOTERMIN ALFA",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.979",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000048148",
@@ -3863,7 +4787,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.978",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000020591",
@@ -3888,7 +4818,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.989",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000039835",
@@ -3913,7 +4849,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.912",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000025537",
@@ -3938,7 +4880,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.783",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000029309",
@@ -3963,7 +4911,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.882",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000006205",
@@ -3988,7 +4942,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.6",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000035805",
@@ -4013,7 +4973,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.991",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000021318",
@@ -4038,7 +5004,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.976",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000023913",
@@ -4063,7 +5035,13 @@
       "unique_clinical_drugs": 2,
       "max_clinical_phase": 3,
       "clinical_status": "Clinical_Trial (Phase 3)",
-      "representative_drugs": "DARAPLADIB; RILAPLADIB"
+      "representative_drugs": "DARAPLADIB; RILAPLADIB",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.869",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 3,
+      "cns_indication_examples": "DARAPLADIB (carotid artery disorder); RILAPLADIB (Alzheimer disease)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000007097",
@@ -4088,7 +5066,13 @@
       "unique_clinical_drugs": 6,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "DESLANOSIDE; LANATOSIDE C; ACETYLDIGITOXIN"
+      "representative_drugs": "DESLANOSIDE; LANATOSIDE C; ACETYLDIGITOXIN",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.934",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000026424",
@@ -4113,7 +5097,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.822",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000030495",
@@ -4138,7 +5128,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.935",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000020734",
@@ -4163,7 +5159,13 @@
       "unique_clinical_drugs": 27,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "AMANTADINE HYDROCHLORIDE; ACAMPROSATE CALCIUM; FELBAMATE"
+      "representative_drugs": "AMANTADINE HYDROCHLORIDE; ACAMPROSATE CALCIUM; FELBAMATE",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.953",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "ACAMPROSATE CALCIUM (alcohol dependence); AMANTADINE HYDROCHLORIDE (Parkinson disease)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000060961",
@@ -4188,7 +5190,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.937",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000106379",
@@ -4213,7 +5221,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.955",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000029231",
@@ -4238,7 +5252,13 @@
       "unique_clinical_drugs": 33,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "CEDIRANIB; RIPRETINIB; PAZOPANIB HYDROCHLORIDE"
+      "representative_drugs": "CEDIRANIB; RIPRETINIB; PAZOPANIB HYDROCHLORIDE",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.994",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "CEDIRANIB (glioblastoma); MASITINIB (amyotrophic lateral sclerosis)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000021614",
@@ -4263,7 +5283,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.954",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000015829",
@@ -4288,7 +5314,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.95",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000030657",
@@ -4313,7 +5345,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.938",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000016995",
@@ -4338,7 +5376,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.872",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000036466",
@@ -4363,7 +5407,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.956",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000052229",
@@ -4388,7 +5438,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.915",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000046160",
@@ -4413,7 +5469,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.935",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000001036",
@@ -4438,7 +5500,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.901",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000051910",
@@ -4463,7 +5531,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.891",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000068748",
@@ -4488,7 +5562,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.944",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000032482",
@@ -4513,7 +5593,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.921",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000016487",
@@ -4538,7 +5624,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.659",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000034000",
@@ -4563,7 +5655,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.976",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000032911",
@@ -4588,7 +5686,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.931",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000020723",
@@ -4613,7 +5717,13 @@
       "unique_clinical_drugs": 10,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "BEPRIDIL; PHLOROGLUCINOL; IMAGABALIN"
+      "representative_drugs": "BEPRIDIL; PHLOROGLUCINOL; IMAGABALIN",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.938",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 3,
+      "cns_indication_examples": "IMAGABALIN (generalized anxiety disorder); ATAGABALIN (insomnia)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000040254",
@@ -4638,7 +5748,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.596",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000050272",
@@ -4663,7 +5779,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.905",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022799",
@@ -4688,7 +5810,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.572",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000031610",
@@ -4713,7 +5841,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.767",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000013523",
@@ -4738,7 +5872,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.936",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000039830",
@@ -4763,7 +5903,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.947",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000032724",
@@ -4788,7 +5934,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.909",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000052613",
@@ -4813,7 +5965,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.953",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000035109",
@@ -4838,7 +5996,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.812",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000010505",
@@ -4863,7 +6027,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.966",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000034164",
@@ -4888,7 +6058,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.757",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000026249",
@@ -4913,7 +6089,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.783",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000033006",
@@ -4938,7 +6120,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.83",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000062980",
@@ -4963,7 +6151,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.98",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000030218",
@@ -4988,7 +6182,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.999",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000033149",
@@ -5013,7 +6213,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.974",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000015090",
@@ -5038,7 +6244,13 @@
       "unique_clinical_drugs": 1,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": "ANTRAFENINE"
+      "representative_drugs": "ANTRAFENINE",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.897",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000017344",
@@ -5063,7 +6275,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.382",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000057098",
@@ -5088,7 +6306,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.951",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000036103",
@@ -5113,7 +6337,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.879",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000031586",
@@ -5138,7 +6368,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.966",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000036256",
@@ -5163,7 +6399,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.988",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000039831",
@@ -5188,7 +6430,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.94",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000024620",
@@ -5213,7 +6461,13 @@
       "unique_clinical_drugs": 45,
       "max_clinical_phase": 4,
       "clinical_status": "Approved_Drug (Phase 4)",
-      "representative_drugs": "NINTEDANIB ESYLATE; TIVOZANIB; CEDIRANIB"
+      "representative_drugs": "NINTEDANIB ESYLATE; TIVOZANIB; CEDIRANIB",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.937",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 4,
+      "cns_indication_examples": "CEDIRANIB (glioblastoma); MASITINIB (amyotrophic lateral sclerosis)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000029761",
@@ -5238,7 +6492,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.943",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000027737",
@@ -5263,7 +6523,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.981",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000048939",
@@ -5288,7 +6554,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.891",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022462",
@@ -5313,7 +6585,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.738",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000052387",
@@ -5338,7 +6616,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.888",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000020695",
@@ -5363,7 +6647,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.952",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000017897",
@@ -5388,7 +6678,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.911",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000003617",
@@ -5413,7 +6709,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.571",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000078302",
@@ -5438,7 +6740,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.935",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000043556",
@@ -5463,7 +6771,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.772",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000026193",
@@ -5488,7 +6802,13 @@
       "unique_clinical_drugs": 5,
       "max_clinical_phase": 3,
       "clinical_status": "Clinical_Trial (Phase 3)",
-      "representative_drugs": "L19IL2; RADRETUMAB; AS-1409"
+      "representative_drugs": "L19IL2; RADRETUMAB; AS-1409",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.912",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000028487",
@@ -5513,7 +6833,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Microglia",
+      "human_brain_tau": "0.96",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000029661",
@@ -5538,7 +6864,13 @@
       "unique_clinical_drugs": 2,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": "COLLAGENASE CLOSTRIDIUM HISTOLYTICUM; OCRIPLASMIN"
+      "representative_drugs": "COLLAGENASE CLOSTRIDIUM HISTOLYTICUM; OCRIPLASMIN",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.999",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000032368",
@@ -5563,7 +6895,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.767",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000042284",
@@ -5588,7 +6926,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.989",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000020467",
@@ -5613,7 +6957,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.981",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000025780",
@@ -5638,7 +6988,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.97",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000005397",
@@ -5663,7 +7019,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.954",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000039004",
@@ -5688,7 +7050,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Vascular/Mural",
+      "human_brain_tau": "0.92",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000064246",
@@ -5713,7 +7081,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.944",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000029223",
@@ -5738,7 +7112,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.705",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000004267",
@@ -5763,7 +7143,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.753",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000019874",
@@ -5788,7 +7174,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "OPCs",
+      "human_brain_tau": "0.822",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000033208",
@@ -5813,7 +7205,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.833",
+      "cross_species_same_dominant_lineage": false,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000020396",
@@ -5838,7 +7236,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Inhibitory",
+      "human_brain_tau": "0.725",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000017390",
@@ -5863,7 +7267,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Preclinical_Tractable (SM/AB)",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.779",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000020932",
@@ -5888,7 +7298,13 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Astrocytes",
+      "human_brain_tau": "0.987",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000018411",
@@ -5913,7 +7329,13 @@
       "unique_clinical_drugs": 6,
       "max_clinical_phase": 2,
       "clinical_status": "Clinical_Trial (Phase 2)",
-      "representative_drugs": "ZAGOTENEMAB; GOSURANEMAB; BEPRANEMAB"
+      "representative_drugs": "ZAGOTENEMAB; GOSURANEMAB; BEPRANEMAB",
+      "human_brain_dominant_class": "Oligodendrocytes",
+      "human_brain_tau": "0.51",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": true,
+      "max_cns_clinical_phase": 2,
+      "cns_indication_examples": "BEPRANEMAB (Alzheimer disease); GOSURANEMAB (progressive supranuclear palsy)"
     },
     {
       "ensembl_mouse_id": "ENSMUSG00000022055",
@@ -5938,137 +7360,495 @@
       "unique_clinical_drugs": 0,
       "max_clinical_phase": 0,
       "clinical_status": "Untapped_Ortholog",
-      "representative_drugs": ""
+      "representative_drugs": "",
+      "human_brain_dominant_class": "Excitatory",
+      "human_brain_tau": "0.803",
+      "cross_species_same_dominant_lineage": true,
+      "cns_neuro_indication_flag": false,
+      "max_cns_clinical_phase": 0,
+      "cns_indication_examples": ""
     }
   ],
   "hipposeq_concordance": [
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "DG",
       "Hipposeq_GSE74985_Subfield": "DG",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": 0.6772,
       "P_value": 6.8800000000000005e-155,
-      "Diagonal_Match": true
+      "Diagonal_Match": true,
+      "BH_FDR_q": 5.5040000000000004e-154
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "DG",
       "Hipposeq_GSE74985_Subfield": "CA3",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": -0.2639,
       "P_value": 9.699000000000001e-20,
-      "Diagonal_Match": false
+      "Diagonal_Match": false,
+      "BH_FDR_q": 1.94e-19
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "DG",
       "Hipposeq_GSE74985_Subfield": "CA2",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": -0.2093,
       "P_value": 7.911e-13,
-      "Diagonal_Match": false
+      "Diagonal_Match": false,
+      "BH_FDR_q": 1.266e-12
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "DG",
       "Hipposeq_GSE74985_Subfield": "CA1",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": -0.4118,
       "P_value": 3.254e-48,
-      "Diagonal_Match": false
+      "Diagonal_Match": false,
+      "BH_FDR_q": 8.677e-48
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "CA3",
       "Hipposeq_GSE74985_Subfield": "DG",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": -0.1496,
       "P_value": 3.549e-07,
-      "Diagonal_Match": false
+      "Diagonal_Match": false,
+      "BH_FDR_q": 5.161e-07
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "CA3",
       "Hipposeq_GSE74985_Subfield": "CA3",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": 0.4814,
       "P_value": 1.2369999999999998e-67,
-      "Diagonal_Match": true
+      "Diagonal_Match": true,
+      "BH_FDR_q": 5.6459999999999995e-67
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "CA3",
       "Hipposeq_GSE74985_Subfield": "CA2",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": 0.1105,
       "P_value": 0.0001748,
-      "Diagonal_Match": false
+      "Diagonal_Match": false,
+      "BH_FDR_q": 0.0002151
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "CA3",
       "Hipposeq_GSE74985_Subfield": "CA1",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": -0.2194,
       "P_value": 5.521e-14,
-      "Diagonal_Match": false
+      "Diagonal_Match": false,
+      "BH_FDR_q": 9.815e-14
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "CA2",
       "Hipposeq_GSE74985_Subfield": "DG",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": -0.2876,
       "P_value": 2.656e-23,
-      "Diagonal_Match": false
+      "Diagonal_Match": false,
+      "BH_FDR_q": 6.07e-23
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "CA2",
       "Hipposeq_GSE74985_Subfield": "CA3",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": 0.1159,
       "P_value": 8.233e-05,
-      "Diagonal_Match": false
+      "Diagonal_Match": false,
+      "BH_FDR_q": 0.0001098
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "CA2",
       "Hipposeq_GSE74985_Subfield": "CA2",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": 0.414,
       "P_value": 9.003e-49,
-      "Diagonal_Match": true
+      "Diagonal_Match": true,
+      "BH_FDR_q": 2.881e-48
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "CA2",
       "Hipposeq_GSE74985_Subfield": "CA1",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": -0.0663,
       "P_value": 0.02475,
-      "Diagonal_Match": false
+      "Diagonal_Match": false,
+      "BH_FDR_q": 0.0264
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "CA1",
       "Hipposeq_GSE74985_Subfield": "DG",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": -0.4812,
       "P_value": 1.4119999999999999e-67,
-      "Diagonal_Match": false
+      "Diagonal_Match": false,
+      "BH_FDR_q": 5.6459999999999995e-67
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "CA1",
       "Hipposeq_GSE74985_Subfield": "CA3",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": 0.0708,
       "P_value": 0.01644,
-      "Diagonal_Match": false
+      "Diagonal_Match": false,
+      "BH_FDR_q": 0.01879
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "CA1",
       "Hipposeq_GSE74985_Subfield": "CA2",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": 0.0571,
       "P_value": 0.05311,
-      "Diagonal_Match": false
+      "Diagonal_Match": false,
+      "BH_FDR_q": 0.05311
     },
     {
+      "Validation_Mode": "Primary_Subfield_Informative_1148",
       "TBI_HippoAtlas_Subfield": "CA1",
       "Hipposeq_GSE74985_Subfield": "CA1",
-      "N_Subfield_Informative_Genes": 1148,
+      "N_Genes": 1148,
       "Spearman_rho": 0.7195,
       "P_value": 1.083e-183,
-      "Diagonal_Match": true
+      "Diagonal_Match": true,
+      "BH_FDR_q": 1.733e-182
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "DG",
+      "Hipposeq_GSE74985_Subfield": "DG",
+      "N_Genes": 2707,
+      "Spearman_rho": 0.6178,
+      "P_value": 9.823e-285,
+      "Diagonal_Match": true,
+      "BH_FDR_q": 1.572e-283
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "DG",
+      "Hipposeq_GSE74985_Subfield": "CA3",
+      "N_Genes": 2707,
+      "Spearman_rho": -0.2777,
+      "P_value": 4.15e-49,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 8.3e-49
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "DG",
+      "Hipposeq_GSE74985_Subfield": "CA2",
+      "N_Genes": 2707,
+      "Spearman_rho": -0.2361,
+      "P_value": 1.299e-35,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 2.3100000000000001e-35
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "DG",
+      "Hipposeq_GSE74985_Subfield": "CA1",
+      "N_Genes": 2707,
+      "Spearman_rho": -0.3446,
+      "P_value": 2.389e-76,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 6.371000000000001e-76
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "CA3",
+      "Hipposeq_GSE74985_Subfield": "DG",
+      "N_Genes": 2707,
+      "Spearman_rho": -0.13,
+      "P_value": 1.127e-11,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 1.639e-11
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "CA3",
+      "Hipposeq_GSE74985_Subfield": "CA3",
+      "N_Genes": 2707,
+      "Spearman_rho": 0.4416,
+      "P_value": 1.303e-129,
+      "Diagonal_Match": true,
+      "BH_FDR_q": 5.21e-129
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "CA3",
+      "Hipposeq_GSE74985_Subfield": "CA2",
+      "N_Genes": 2707,
+      "Spearman_rho": 0.0695,
+      "P_value": 0.0002966,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 0.0003163
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "CA3",
+      "Hipposeq_GSE74985_Subfield": "CA1",
+      "N_Genes": 2707,
+      "Spearman_rho": -0.1805,
+      "P_value": 2.972e-21,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 4.755e-21
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "CA2",
+      "Hipposeq_GSE74985_Subfield": "DG",
+      "N_Genes": 2707,
+      "Spearman_rho": -0.3688,
+      "P_value": 5.304999999999999e-88,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 1.698e-87
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "CA2",
+      "Hipposeq_GSE74985_Subfield": "CA3",
+      "N_Genes": 2707,
+      "Spearman_rho": 0.1063,
+      "P_value": 2.966e-08,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 3.389e-08
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "CA2",
+      "Hipposeq_GSE74985_Subfield": "CA2",
+      "N_Genes": 2707,
+      "Spearman_rho": 0.3321,
+      "P_value": 1.015e-70,
+      "Diagonal_Match": true,
+      "BH_FDR_q": 2.319e-70
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "CA2",
+      "Hipposeq_GSE74985_Subfield": "CA1",
+      "N_Genes": 2707,
+      "Spearman_rho": 0.0485,
+      "P_value": 0.01168,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 0.01168
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "CA1",
+      "Hipposeq_GSE74985_Subfield": "DG",
+      "N_Genes": 2707,
+      "Spearman_rho": -0.477,
+      "P_value": 7.375000000000001e-154,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 3.933e-153
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "CA1",
+      "Hipposeq_GSE74985_Subfield": "CA3",
+      "N_Genes": 2707,
+      "Spearman_rho": 0.1148,
+      "P_value": 2.084e-09,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 2.566e-09
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "CA1",
+      "Hipposeq_GSE74985_Subfield": "CA2",
+      "N_Genes": 2707,
+      "Spearman_rho": 0.1286,
+      "P_value": 1.84e-11,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 2.454e-11
+    },
+    {
+      "Validation_Mode": "External_Hipposeq_Defined_Only_ZeroCircularity",
+      "TBI_HippoAtlas_Subfield": "CA1",
+      "Hipposeq_GSE74985_Subfield": "CA1",
+      "N_Genes": 2707,
+      "Spearman_rho": 0.5608,
+      "P_value": 3.9329999999999996e-224,
+      "Diagonal_Match": true,
+      "BH_FDR_q": 3.1460000000000002e-223
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "DG",
+      "Hipposeq_GSE74985_Subfield": "DG",
+      "N_Genes": 1148,
+      "Spearman_rho": 0.657,
+      "P_value": 9.421e-143,
+      "Diagonal_Match": true,
+      "BH_FDR_q": 7.536000000000001e-142
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "DG",
+      "Hipposeq_GSE74985_Subfield": "CA3",
+      "N_Genes": 1148,
+      "Spearman_rho": -0.2621,
+      "P_value": 1.747e-19,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 3.493e-19
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "DG",
+      "Hipposeq_GSE74985_Subfield": "CA2",
+      "N_Genes": 1148,
+      "Spearman_rho": -0.1931,
+      "P_value": 4.136e-11,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 7.354e-11
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "DG",
+      "Hipposeq_GSE74985_Subfield": "CA1",
+      "N_Genes": 1148,
+      "Spearman_rho": -0.4109,
+      "P_value": 5.464e-48,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 1.748e-47
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "CA3",
+      "Hipposeq_GSE74985_Subfield": "DG",
+      "N_Genes": 1148,
+      "Spearman_rho": -0.1677,
+      "P_value": 1.082e-08,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 1.573e-08
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "CA3",
+      "Hipposeq_GSE74985_Subfield": "CA3",
+      "N_Genes": 1148,
+      "Spearman_rho": 0.4402,
+      "P_value": 1.33e-55,
+      "Diagonal_Match": true,
+      "BH_FDR_q": 5.318e-55
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "CA3",
+      "Hipposeq_GSE74985_Subfield": "CA2",
+      "N_Genes": 1148,
+      "Spearman_rho": 0.1117,
+      "P_value": 0.00015,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 0.0001846
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "CA3",
+      "Hipposeq_GSE74985_Subfield": "CA1",
+      "N_Genes": 1148,
+      "Spearman_rho": -0.1894,
+      "P_value": 9.939e-11,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 1.59e-10
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "CA2",
+      "Hipposeq_GSE74985_Subfield": "DG",
+      "N_Genes": 1148,
+      "Spearman_rho": -0.2729,
+      "P_value": 4.747e-21,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 1.085e-20
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "CA2",
+      "Hipposeq_GSE74985_Subfield": "CA3",
+      "N_Genes": 1148,
+      "Spearman_rho": 0.112,
+      "P_value": 0.0001437,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 0.0001846
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "CA2",
+      "Hipposeq_GSE74985_Subfield": "CA2",
+      "N_Genes": 1148,
+      "Spearman_rho": 0.362,
+      "P_value": 7.363e-37,
+      "Diagonal_Match": true,
+      "BH_FDR_q": 1.963e-36
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "CA2",
+      "Hipposeq_GSE74985_Subfield": "CA1",
+      "N_Genes": 1148,
+      "Spearman_rho": -0.0174,
+      "P_value": 0.5565,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 0.5565
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "CA1",
+      "Hipposeq_GSE74985_Subfield": "DG",
+      "N_Genes": 1148,
+      "Spearman_rho": -0.4925,
+      "P_value": 3.49e-71,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 1.862e-70
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "CA1",
+      "Hipposeq_GSE74985_Subfield": "CA3",
+      "N_Genes": 1148,
+      "Spearman_rho": 0.0875,
+      "P_value": 0.002994,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 0.003422
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "CA1",
+      "Hipposeq_GSE74985_Subfield": "CA2",
+      "N_Genes": 1148,
+      "Spearman_rho": 0.0704,
+      "P_value": 0.01702,
+      "Diagonal_Match": false,
+      "BH_FDR_q": 0.01815
+    },
+    {
+      "Validation_Mode": "Unperturbed_Sham_plus_CCIScr_Only",
+      "TBI_HippoAtlas_Subfield": "CA1",
+      "Hipposeq_GSE74985_Subfield": "CA1",
+      "N_Genes": 1148,
+      "Spearman_rho": 0.6995,
+      "P_value": 1.979e-169,
+      "Diagonal_Match": true,
+      "BH_FDR_q": 3.167e-168
     }
   ]
 }
