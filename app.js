@@ -822,7 +822,7 @@
   }
 
   function copyBibtex() {
-    const bib = `@article{Sheng2026TBIHippoAtlas,\n  author = {Sheng, Jiangtao and Zhu, Lihong and Liu, Xueer and Lin, Runmin and Li, Kangsheng and Chen, Weiqiang},\n  title = {TBI-HippoAtlas: a single-nucleus and translational reference atlas of the chronic post-traumatic mouse hippocampus},\n  journal = {Journal of Translational Medicine},\n  year = {2026},\n  note = {NCBI GEO: GSE333879; Zenodo: 10.5281/zenodo.24588468; https://sjt503.github.io/TBI-HippoAtlas/}\n}`;
+    const bib = `@article{Sheng2026TBIHippoAtlas,\n  author = {Sheng, Jiangtao and Zhu, Lihong and Liu, Xueer and Lin, Runmin and Li, Kangsheng and Chen, Weiqiang},\n  title = {Single-Nucleus Transcriptomic Landscape and Translational Biomarker Mapping of the Chronic Post-Traumatic Mouse Hippocampus},\n  journal = {Cellular and Molecular Neurobiology (under review)},\n  year = {2026},\n  note = {NCBI GEO: GSE333879; Zenodo: https://zenodo.org/records/24588468; https://sjt503.github.io/TBI-HippoAtlas/}\n}`;
     if (navigator.clipboard) navigator.clipboard.writeText(bib);
     const toast = document.getElementById("bibtex-toast");
     if (toast) {
