@@ -1,6 +1,8 @@
-/* TBI-HippoAtlas v1.1 Interactive Portal Engine — Unified Okabe-Ito Style & Zero-Overlap Layout */
+/* TBI-HippoAtlas v2.1.1 Interactive Portal Engine — Unified Okabe-Ito Style, Multi-Library Bijection & XSS-Safe State */
 (function () {
   "use strict";
+
+  const DATA_VER = "2.1.1";
 
   const PALETTE_CT = {
     "Excitatory": "#0072B2",
@@ -102,7 +104,7 @@
     if (STATE.fp || STATE.fpLoading) return;
     STATE.fpLoading = true;
     try {
-      const res = await fetch("data/featureplot_44genes.json");
+      const res = await fetch(`data/featureplot_44genes.json?v=${DATA_VER}`);
       STATE.fp = await res.json();
     } finally {
       STATE.fpLoading = false;
@@ -117,7 +119,7 @@
     const fpWrap = document.getElementById("fp-gene-wrap");
     if (fpWrap) fpWrap.style.display = colorMode === "fp" ? "block" : "none";
     if (colorMode === "fp" && !STATE.fp) {
-      document.getElementById("atlas-summary-box").innerHTML = "Loading single-nucleus expression bundle...";
+      document.getElementById("atlas-summary-box").textContent = "Loading single-nucleus expression bundle...";
       ensureFpLoaded().then(renderAtlas);
       return;
     }
@@ -152,14 +154,13 @@
         labels = c.subfields;
         colArr = c.sub;
         paletteFn = (i) => PALETTE_SUB[i % PALETTE_SUB.length];
-        // Draw Non-Excitatory (5) and Unassigned (4) FIRST so colored DG/CA3/CA2/CA1 sit cleanly ON TOP!
         drawOrder = [5, 4, 0, 1, 2, 3];
       } else if (colorMode === "sr") {
         labels = c.singler_categories;
         colArr = c.sr;
         paletteFn = (i) => PALETTE_SR[i % PALETTE_SR.length];
       } else if (colorMode === "lib") {
-        labels = ["Sham", "CCI + Scr-AAV", "CCI + Tgfbr1-AAV"];
+        labels = ["Sham", "CCI_Scr", "CCI_TGFbetaR1_KO"];
         colArr = c.lib;
         paletteFn = (i) => PALETTE_LIB[i % PALETTE_LIB.length];
       } else {
@@ -270,11 +271,17 @@
     Plotly.react("plot-atlas", traces, layout, PLOTLY_CFG);
     const filtersDesc = [];
     if (singletOnly) filtersDesc.push("scDblFinder singlets");
-    if (unpertOnly) filtersDesc.push("unperturbed Sham + CCI_Scr");
+    if (unpertOnly) filtersDesc.push("non-Tgfbr1-targeted Sham + CCI_Scr");
     if (colorMode === "fp") filtersDesc.push(`FeaturePlot: ${document.getElementById("sel-fp-gene").value}`);
-    document.getElementById("atlas-summary-box").innerHTML =
-      `<strong>Displaying ${fmtInt(keepIdx.length)} / 35,047 nuclei</strong> in ${proj.toUpperCase()} space ` +
-      (filtersDesc.length ? `(${filtersDesc.join("; ")}).` : "(complete post-QC release).");
+    const sumEl = document.getElementById("atlas-summary-box");
+    sumEl.textContent = "";
+    const strongEl = document.createElement("strong");
+    strongEl.textContent = `Displaying ${fmtInt(keepIdx.length)} / 35,047 nuclei`;
+    sumEl.appendChild(strongEl);
+    sumEl.appendChild(document.createTextNode(
+      ` in ${proj.toUpperCase()} space ` +
+      (filtersDesc.length ? `(${filtersDesc.join("; ")}).` : "(complete post-QC release).")
+    ));
   }
 
   function ensureLogFact(maxN) {
@@ -308,7 +315,7 @@
     const rec = STATE.genes.detected_genes[mSym];
     if (!rec) return;
     const [hSym, , mTau, , ctMean, , , hInfo] = rec;
-    const labels = ["Exc", "Inh", "Astro", "Oligo", "OPC", "Micro", "Vasc/Endo"];
+    const labels = ["Exc", "Inh", "Astro", "Oligo", "OPC", "Micro", "Vasc/Mural"];
     const mMax = Math.max(1e-6, ...ctMean);
     const mNorm = ctMean.map((v) => Math.round((v / mMax) * 1000) / 10);
     const traces = [{
@@ -328,7 +335,7 @@
     }
     Plotly.react("plot-cross-species", traces, {
       barmode: "group",
-      margin: { l: 64, r: 10, t: 28, b: 38 },
+      margin: { l: 68, r: 10, t: 28, b: 38 },
       paper_bgcolor: "#ffffff", plot_bgcolor: "#ffffff",
       xaxis: { title: "Normalized Peak (%)", range: [0, 108], gridcolor: "#f1f5f9" },
       yaxis: { autorange: "reversed" },
@@ -388,6 +395,55 @@
     }, PLOTLY_CFG);
   }
 
+  function clearGenePlotsAndDisableExport() {
+    STATE.lastQueriedRows = [];
+    STATE.lastEnrichRows = [];
+    const btnG = document.getElementById("btn-dl-gene");
+    const btnE = document.getElementById("btn-dl-enrich");
+    if (btnG) btnG.disabled = true;
+    if (btnE) btnE.disabled = true;
+    const csSel = document.getElementById("sel-cs-gene");
+    if (csSel) csSel.innerHTML = "";
+    ["plot-dotplot", "plot-subfield", "plot-cross-species", "plot-enrich"].forEach((pid) => {
+      const el = document.getElementById(pid);
+      if (el) {
+        Plotly.react(el, [], {
+          paper_bgcolor: "#ffffff",
+          plot_bgcolor: "#ffffff",
+          xaxis: { visible: false },
+          yaxis: { visible: false },
+          annotations: [{
+            text: "No matched detected genes to display",
+            xref: "paper", yref: "paper", x: 0.5, y: 0.5,
+            showarrow: false, font: { size: 12, color: "#64748b" }
+          }]
+        }, PLOTLY_CFG);
+      }
+    });
+  }
+
+  function renderGeneMatchStatusSafe(allMatchedCount, plottedCount, zeroFound, notFound) {
+    const box = document.getElementById("gene-match-status");
+    box.textContent = "";
+    const st = document.createElement("strong");
+    st.textContent = String(allMatchedCount);
+    box.appendChild(st);
+    box.appendChild(document.createTextNode(` detected (${plottedCount} plotted)`));
+
+    if (zeroFound.length) {
+      box.appendChild(document.createTextNode(" · 0-UMI in mm10-2020-A: "));
+      const c1 = document.createElement("code");
+      c1.textContent = zeroFound.join(", ");
+      box.appendChild(c1);
+    }
+    if (notFound.length) {
+      box.appendChild(document.createTextNode(" · Unmatched: "));
+      const c2 = document.createElement("code");
+      c2.textContent = notFound.join(", ");
+      box.appendChild(c2);
+    }
+  }
+
   function renderGeneModule() {
     if (!STATE.genes) return;
     const rawTokens = document.getElementById("inp-genes").value
@@ -418,18 +474,28 @@
 
     const matched = allMatched.slice(0, 14);
     STATE.lastMatched = matched;
+    renderGeneMatchStatusSafe(allMatched.length, matched.length, zeroFound, notFound);
 
-    const statusParts = [`<strong>${allMatched.length}</strong> detected (${matched.length} plotted)`];
-    if (zeroFound.length) statusParts.push(`0-UMI in mm10-2020-A: <code>${zeroFound.join(", ")}</code>`);
-    if (notFound.length) statusParts.push(`Unmatched: <code>${notFound.join(", ")}</code>`);
-    document.getElementById("gene-match-status").innerHTML = statusParts.join(" · ");
+    if (matched.length === 0) {
+      clearGenePlotsAndDisableExport();
+      return;
+    }
 
-    if (matched.length === 0) return;
+    const btnG = document.getElementById("btn-dl-gene");
+    const btnE = document.getElementById("btn-dl-enrich");
+    if (btnG) btnG.disabled = false;
+    if (btnE) btnE.disabled = false;
 
     const csSel = document.getElementById("sel-cs-gene");
     if (csSel) {
       const prev = csSel.value;
-      csSel.innerHTML = matched.map((g) => `<option value="${g}">${g}</option>`).join("");
+      csSel.textContent = "";
+      matched.forEach((g) => {
+        const opt = document.createElement("option");
+        opt.value = g;
+        opt.textContent = g;
+        csSel.appendChild(opt);
+      });
       csSel.value = matched.includes(prev) ? prev : (matched.includes("Gfap") ? "Gfap" : matched[0]);
     }
     renderCrossSpeciesPlot();
@@ -492,7 +558,7 @@
       yaxis: { autorange: "reversed", gridcolor: "#f1f5f9", mirror: true, linecolor: "#334155", linewidth: 1 }
     }, PLOTLY_CFG);
 
-    const sbs = STATE.genes.subfields; // ["DG", "CA3", "CA2", "CA1"]
+    const sbs = STATE.genes.subfields;
     const zMat = sbs.map((_, sIdx) =>
       matched.map((mSym) => STATE.genes.detected_genes[mSym][5][sIdx])
     );
@@ -605,12 +671,16 @@
         })
         .join(", ");
 
+      const rawSub = String(r.Dominant_Excitatory_Subfield || "");
+      const peakExcSub = (r.Dominant_Cell_Class === "Excitatory" && !rawSub.startsWith("Not applicable"))
+        ? rawSub
+        : "N/A (non-Exc.)";
       const tr = document.createElement("tr");
       tr.innerHTML =
         `<td><strong><em>${r.Mouse_Gene}</em></strong> / ${r.Human_Ortholog}</td>` +
         `<td><span class="tag ${isTierA ? "tag-tierA" : "tag-tierB"}">${isTierA ? "Tier A" : "Tier B"}</span></td>` +
         `<td>${r.Dominant_Cell_Class} (<strong>${tau.toFixed(3)}</strong>; Human τ=${hTau})</td>` +
-        `<td>${r.Dominant_Excitatory_Subfield}</td>` +
+        `<td>${peakExcSub}</td>` +
         `<td>${Number(r.Astrocytes_pct).toFixed(1)} / ${Number(r.OPCs_pct).toFixed(1)} / ${Number(r.Oligodendrocytes_pct).toFixed(1)} / ${Number(r.Excitatory_pct).toFixed(1)}%</td>` +
         `<td>${pmids}</td>`;
       tbodyBio.appendChild(tr);
@@ -678,11 +748,12 @@
       const ab = r.ab_tractable === true || r.ab_tractable === "True" ? "AB✓" : "AB–";
       const ensUrl = r.human_ensembl_id ? `https://platform.opentargets.org/target/${r.human_ensembl_id}` : "#";
       const cnsPill = isCns ? ` <span class="tag tag-tierA">CNS Ph${r.max_cns_clinical_phase}</span>` : "";
+      const tauDisp = Number(r.cell_class_tau_exact ?? r.cell_class_tau_pub3dec).toFixed(3);
 
       const tr = document.createElement("tr");
       tr.innerHTML =
         `<td style="white-space:nowrap;"><strong><em>${r.mouse_gene}</em></strong> &rarr; <a href="${ensUrl}" target="_blank" rel="noopener">${r.human_symbol}</a></td>` +
-        `<td>${r.dominant_cell_class} (${Number(r.cell_class_tau_pub3dec).toFixed(3)})</td>` +
+        `<td>${r.dominant_cell_class} (${tauDisp})</td>` +
         `<td><span class="tag ${badgeCls}">${statusStr}</span>${cnsPill}</td>` +
         `<td style="white-space:nowrap;"><code>${sm}/${ab}</code></td>` +
         `<td>${r.cns_indication_examples || r.representative_drugs || "—"}</td>`;
@@ -736,15 +807,19 @@
     const allRow = rows.find((r) => r.CellClass === "All_Nuclei" && Number(r.Threshold_UMI) === thr);
     const oliRow = rows.find((r) => r.CellClass === "Oligodendrocytes" && Number(r.Threshold_UMI) === thr);
     const micRow = rows.find((r) => r.CellClass === "Microglia" && Number(r.Threshold_UMI) === thr);
+    const excRow = rows.find((r) => r.CellClass === "Excitatory" && Number(r.Threshold_UMI) === thr);
     if (allRow && oliRow && micRow) {
       const decExcl = allRow.Median_decontX_Excluded_Pct !== null && !Number.isNaN(Number(allRow.Median_decontX_Excluded_Pct))
         ? `${Number(allRow.Median_decontX_Excluded_Pct).toFixed(2)}%`
         : "N/A (baseline)";
+      const excDecExcl = excRow && excRow.Median_decontX_Excluded_Pct !== null && !Number.isNaN(Number(excRow.Median_decontX_Excluded_Pct))
+        ? ` (Exc excluded: ${Number(excRow.Median_decontX_Excluded_Pct).toFixed(2)}% vs. retained ${Number(excRow.Median_decontX_Retained_Pct).toFixed(2)}%)`
+        : "";
       document.getElementById("qc-readout-box").innerHTML =
         `<strong>${lib} @ ${allRow.Rule} UMIs:</strong> Overall retained <strong>${fmtInt(allRow.Retained_Nuclei)} / ${fmtInt(allRow.Baseline_Nuclei)} (${Number(allRow.Retained_Pct_of_Class).toFixed(2)}%)</strong> · ` +
         `Oligodendrocytes <strong>${Number(oliRow.Retained_Pct_of_Class).toFixed(2)}%</strong> · ` +
         `Microglia <strong>${Number(micRow.Retained_Pct_of_Class).toFixed(2)}%</strong> · ` +
-        `Median decontX retained <strong>${Number(allRow.Median_decontX_Retained_Pct).toFixed(2)}%</strong> vs. excluded <strong>${decExcl}</strong>.`;
+        `Pooled median decontX retained <strong>${Number(allRow.Median_decontX_Retained_Pct).toFixed(2)}%</strong> vs. excluded <strong>${decExcl}</strong>${excDecExcl}.`;
     }
   }
 
@@ -796,7 +871,16 @@
     if (p.get("proj")) document.getElementById("sel-proj").value = p.get("proj");
     if (p.get("color")) document.getElementById("sel-color").value = p.get("color");
     if (p.get("fp") && document.getElementById("sel-fp-gene")) document.getElementById("sel-fp-gene").value = p.get("fp");
-    if (p.get("genes")) document.getElementById("inp-genes").value = p.get("genes");
+    if (p.get("singlet") !== null) document.getElementById("chk-singlet-only").checked = p.get("singlet") === "1";
+    if (p.get("nontarg") !== null && document.getElementById("chk-unperturbed-only")) {
+      document.getElementById("chk-unperturbed-only").checked = p.get("nontarg") === "1";
+    }
+    if (p.has("genes")) document.getElementById("inp-genes").value = p.get("genes");
+    if (p.get("ot_ct") && document.getElementById("flt-ot-ct")) document.getElementById("flt-ot-ct").value = p.get("ot_ct");
+    if (p.get("ot_st") && document.getElementById("flt-ot-stage")) document.getElementById("flt-ot-stage").value = p.get("ot_st");
+    if (p.has("ot_q") && document.getElementById("flt-ot-q")) document.getElementById("flt-ot-q").value = p.get("ot_q");
+    if (p.get("qc_lib") && document.getElementById("sel-qc-lib")) document.getElementById("sel-qc-lib").value = p.get("qc_lib");
+    if (p.get("qc_thr") && document.getElementById("sel-qc-thr")) document.getElementById("sel-qc-thr").value = p.get("qc_thr");
     if (p.get("tab")) {
       const btn = document.querySelector(`.tab-btn[data-tab="${p.get("tab")}"]`);
       if (btn) btn.click();
@@ -809,7 +893,15 @@
       tab: activeTab,
       proj: document.getElementById("sel-proj").value,
       color: document.getElementById("sel-color").value,
-      fp: document.getElementById("sel-fp-gene")?.value || "Mapt"
+      fp: document.getElementById("sel-fp-gene")?.value || "Mapt",
+      singlet: document.getElementById("chk-singlet-only").checked ? "1" : "0",
+      nontarg: document.getElementById("chk-unperturbed-only")?.checked ? "1" : "0",
+      genes: document.getElementById("inp-genes").value,
+      ot_ct: document.getElementById("flt-ot-ct")?.value || "ALL",
+      ot_st: document.getElementById("flt-ot-stage")?.value || "ALL",
+      ot_q: document.getElementById("flt-ot-q")?.value || "",
+      qc_lib: document.getElementById("sel-qc-lib")?.value || "CCI_TGFbetaR1_KO",
+      qc_thr: document.getElementById("sel-qc-thr")?.value || "1000"
     });
     const share = `${window.location.origin}${window.location.pathname}?${p.toString()}`;
     if (navigator.clipboard) navigator.clipboard.writeText(share);
@@ -822,7 +914,7 @@
   }
 
   function copyBibtex() {
-    const bib = `@article{Sheng2026TBIHippoAtlas,\n  author = {Sheng, Jiangtao and Zhu, Lihong and Liu, Xueer and Lin, Runmin and Li, Kangsheng and Chen, Weiqiang},\n  title = {Single-Nucleus Transcriptomic Landscape and Translational Biomarker Mapping of the Chronic Post-Traumatic Mouse Hippocampus},\n  journal = {Cellular and Molecular Neurobiology (under review)},\n  year = {2026},\n  note = {NCBI GEO: GSE333879; Zenodo: https://zenodo.org/records/24588468; https://sjt503.github.io/TBI-HippoAtlas/}\n}`;
+    const bib = `@misc{Sheng2026TBIHippoAtlas,\n  author = {Sheng, Jiangtao and Zhu, Lihong and Liu, Xueer and Lin, Runmin and Li, Kangsheng and Chen, Weiqiang},\n  title = {TBI-HippoAtlas: a single-nucleus transcriptomic and translational biomarker database of the chronic post-traumatic mouse hippocampus (v2.1)},\n  year = {2026},\n  howpublished = {Interactive WebGL database and NCBI GEO / Zenodo archive},\n  url = {https://sjt503.github.io/TBI-HippoAtlas/},\n  note = {NCBI GEO: GSE333879 (PRJNA1473151); Zenodo concept archive: https://zenodo.org/records/20508985}\n}`;
     if (navigator.clipboard) navigator.clipboard.writeText(bib);
     const toast = document.getElementById("bibtex-toast");
     if (toast) {
@@ -835,10 +927,10 @@
     setupTabs();
     try {
       const [cellsRes, genesRes, transRes, qcRes] = await Promise.all([
-        fetch("data/cells_35047.json"),
-        fetch("data/genes_32285.json"),
-        fetch("data/translational_bundle.json"),
-        fetch("data/qc_bundle.json")
+        fetch(`data/cells_35047.json?v=${DATA_VER}`),
+        fetch(`data/genes_32285.json?v=${DATA_VER}`),
+        fetch(`data/translational_bundle.json?v=${DATA_VER}`),
+        fetch(`data/qc_bundle.json?v=${DATA_VER}`)
       ]);
       STATE.cells = await cellsRes.json();
       STATE.genes = await genesRes.json();
@@ -902,13 +994,11 @@
       document.getElementById("flt-ot-ct").addEventListener("change", filterOpenTargetsTable);
       document.getElementById("flt-ot-stage").addEventListener("change", filterOpenTargetsTable);
       document.getElementById("flt-ot-q").addEventListener("input", filterOpenTargetsTable);
-
       document.getElementById("sel-qc-lib").addEventListener("change", renderQcModule);
       document.getElementById("sel-qc-thr").addEventListener("change", renderQcModule);
     } catch (err) {
-      console.error("Failed to initialize TBI-HippoAtlas:", err);
       const box = document.getElementById("atlas-summary-box");
-      if (box) box.textContent = "Error loading JSON bundles: " + err.message;
+      if (box) box.textContent = `Failed to load JSON data bundles (${err.message}). Serve via HTTP (e.g. python -m http.server).`;
     }
   }
 

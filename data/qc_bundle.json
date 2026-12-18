@@ -3002,7 +3002,7 @@
       "Trem2_Microglia_Pct": 48.54
     },
     {
-      "Subset_ID": "Singlets_scDblFinder_32238",
+      "Subset_ID": "Singlets_scDblFinder_32241",
       "Total_Nuclei": 32241,
       "220_Marker_Tau_Median": 0.9433,
       "220_Marker_Tau_Spearman_vs_FullAtlas": 0.9733,
@@ -3015,7 +3015,7 @@
       "Trem2_Microglia_Pct": 48.26
     },
     {
-      "Subset_ID": "Unperturbed_Sham_plus_CCIScr_18223",
+      "Subset_ID": "NonTargeted_Sham_plus_CCIScr_18223",
       "Total_Nuclei": 18223,
       "220_Marker_Tau_Median": 0.9342,
       "220_Marker_Tau_Spearman_vs_FullAtlas": 0.9852,
@@ -3026,6 +3026,19 @@
       "Mapt_Excitatory_Pct": 79.36,
       "Gfap_Astrocytes_Pct": 21.29,
       "Trem2_Microglia_Pct": 50.3
+    },
+    {
+      "Subset_ID": "Singlets_NonTargeted_16504",
+      "Total_Nuclei": 16504,
+      "220_Marker_Tau_Median": 0.9458,
+      "220_Marker_Tau_Spearman_vs_FullAtlas": 0.9559,
+      "S100b_OPCs_Pct": 20.19,
+      "S100b_Astrocytes_Pct": 13.75,
+      "S100b_OPC_gt_Astrocyte_Confirmed": true,
+      "Mapt_Oligodendrocytes_Pct": 87.88,
+      "Mapt_Excitatory_Pct": 77.88,
+      "Gfap_Astrocytes_Pct": 21.56,
+      "Trem2_Microglia_Pct": 49.77
     },
     {
       "Subset_ID": "Sham_Only_11378",
@@ -3052,6 +3065,158 @@
       "Mapt_Excitatory_Pct": 91.0,
       "Gfap_Astrocytes_Pct": 23.81,
       "Trem2_Microglia_Pct": 59.72
+    }
+  ],
+  "called_barcode_thresholds": [
+    {
+      "Library": "Sham",
+      "Threshold_UMI": 100,
+      "Called_Barcodes_Total": 12539,
+      "Called_Min_UMI": 503,
+      "Called_Median_UMI": 4341,
+      "Raw_Barcodes_GE_Threshold": 21704,
+      "Called_Barcodes_LT_Threshold": 0,
+      "Uncalled_Barcodes_GE_Threshold": 9165
+    },
+    {
+      "Library": "Sham",
+      "Threshold_UMI": 200,
+      "Called_Barcodes_Total": 12539,
+      "Called_Min_UMI": 503,
+      "Called_Median_UMI": 4341,
+      "Raw_Barcodes_GE_Threshold": 13086,
+      "Called_Barcodes_LT_Threshold": 0,
+      "Uncalled_Barcodes_GE_Threshold": 547
+    },
+    {
+      "Library": "Sham",
+      "Threshold_UMI": 500,
+      "Called_Barcodes_Total": 12539,
+      "Called_Min_UMI": 503,
+      "Called_Median_UMI": 4341,
+      "Raw_Barcodes_GE_Threshold": 12664,
+      "Called_Barcodes_LT_Threshold": 0,
+      "Uncalled_Barcodes_GE_Threshold": 125
+    },
+    {
+      "Library": "Sham",
+      "Threshold_UMI": 800,
+      "Called_Barcodes_Total": 12539,
+      "Called_Min_UMI": 503,
+      "Called_Median_UMI": 4341,
+      "Raw_Barcodes_GE_Threshold": 11977,
+      "Called_Barcodes_LT_Threshold": 645,
+      "Uncalled_Barcodes_GE_Threshold": 83
+    },
+    {
+      "Library": "Sham",
+      "Threshold_UMI": 1000,
+      "Called_Barcodes_Total": 12539,
+      "Called_Min_UMI": 503,
+      "Called_Median_UMI": 4341,
+      "Raw_Barcodes_GE_Threshold": 11352,
+      "Called_Barcodes_LT_Threshold": 1260,
+      "Uncalled_Barcodes_GE_Threshold": 73
+    },
+    {
+      "Library": "CCI_Scr",
+      "Threshold_UMI": 100,
+      "Called_Barcodes_Total": 7442,
+      "Called_Min_UMI": 506,
+      "Called_Median_UMI": 7024,
+      "Raw_Barcodes_GE_Threshold": 23451,
+      "Called_Barcodes_LT_Threshold": 0,
+      "Uncalled_Barcodes_GE_Threshold": 16009
+    },
+    {
+      "Library": "CCI_Scr",
+      "Threshold_UMI": 200,
+      "Called_Barcodes_Total": 7442,
+      "Called_Min_UMI": 506,
+      "Called_Median_UMI": 7024,
+      "Raw_Barcodes_GE_Threshold": 7711,
+      "Called_Barcodes_LT_Threshold": 0,
+      "Uncalled_Barcodes_GE_Threshold": 269
+    },
+    {
+      "Library": "CCI_Scr",
+      "Threshold_UMI": 500,
+      "Called_Barcodes_Total": 7442,
+      "Called_Min_UMI": 506,
+      "Called_Median_UMI": 7024,
+      "Raw_Barcodes_GE_Threshold": 7492,
+      "Called_Barcodes_LT_Threshold": 0,
+      "Uncalled_Barcodes_GE_Threshold": 50
+    },
+    {
+      "Library": "CCI_Scr",
+      "Threshold_UMI": 800,
+      "Called_Barcodes_Total": 7442,
+      "Called_Min_UMI": 506,
+      "Called_Median_UMI": 7024,
+      "Raw_Barcodes_GE_Threshold": 7404,
+      "Called_Barcodes_LT_Threshold": 79,
+      "Uncalled_Barcodes_GE_Threshold": 41
+    },
+    {
+      "Library": "CCI_Scr",
+      "Threshold_UMI": 1000,
+      "Called_Barcodes_Total": 7442,
+      "Called_Min_UMI": 506,
+      "Called_Median_UMI": 7024,
+      "Raw_Barcodes_GE_Threshold": 7308,
+      "Called_Barcodes_LT_Threshold": 174,
+      "Uncalled_Barcodes_GE_Threshold": 40
+    },
+    {
+      "Library": "CCI_TGFbetaR1_KO",
+      "Threshold_UMI": 100,
+      "Called_Barcodes_Total": 19484,
+      "Called_Min_UMI": 500,
+      "Called_Median_UMI": 2717,
+      "Raw_Barcodes_GE_Threshold": 42307,
+      "Called_Barcodes_LT_Threshold": 0,
+      "Uncalled_Barcodes_GE_Threshold": 22823
+    },
+    {
+      "Library": "CCI_TGFbetaR1_KO",
+      "Threshold_UMI": 200,
+      "Called_Barcodes_Total": 19484,
+      "Called_Min_UMI": 500,
+      "Called_Median_UMI": 2717,
+      "Raw_Barcodes_GE_Threshold": 21041,
+      "Called_Barcodes_LT_Threshold": 0,
+      "Uncalled_Barcodes_GE_Threshold": 1557
+    },
+    {
+      "Library": "CCI_TGFbetaR1_KO",
+      "Threshold_UMI": 500,
+      "Called_Barcodes_Total": 19484,
+      "Called_Min_UMI": 500,
+      "Called_Median_UMI": 2717,
+      "Raw_Barcodes_GE_Threshold": 19852,
+      "Called_Barcodes_LT_Threshold": 0,
+      "Uncalled_Barcodes_GE_Threshold": 368
+    },
+    {
+      "Library": "CCI_TGFbetaR1_KO",
+      "Threshold_UMI": 800,
+      "Called_Barcodes_Total": 19484,
+      "Called_Min_UMI": 500,
+      "Called_Median_UMI": 2717,
+      "Raw_Barcodes_GE_Threshold": 17797,
+      "Called_Barcodes_LT_Threshold": 1959,
+      "Uncalled_Barcodes_GE_Threshold": 272
+    },
+    {
+      "Library": "CCI_TGFbetaR1_KO",
+      "Threshold_UMI": 1000,
+      "Called_Barcodes_Total": 19484,
+      "Called_Min_UMI": 500,
+      "Called_Median_UMI": 2717,
+      "Raw_Barcodes_GE_Threshold": 16260,
+      "Called_Barcodes_LT_Threshold": 3442,
+      "Uncalled_Barcodes_GE_Threshold": 218
     }
   ]
 }
